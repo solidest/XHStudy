@@ -1,0 +1,44 @@
+# Nuxt
+.nuxt
+.output
+.data
+dist
+.nitro
+.cache
+
+# Node
+node_modules
+*.log
+
+# Database（演练/生产数据不入库，schema 由迁移脚本生成）
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/backup/
+
+# Test
+playwright-report
+test-results
+.playwright
+.test-tmp
+
+# Env
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# Design doc artifacts
+output/
+
+# 原始真题二进制（本地源数据，不入 git；格式化数据见 docs/data/out/、知识体系源见 docs/data/考标/）
+*.jpg
+*.jpeg
+*.png
+*.pdf
+*.docx

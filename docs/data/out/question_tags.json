@@ -1,0 +1,2876 @@
+{
+  "kb_version": "V1.0",
+  "tags": [
+    {
+      "question_id": "2014_1",
+      "node_code": "1.5.1.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_1",
+      "node_code": "4.1.1.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_2",
+      "node_code": "3.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_3",
+      "node_code": "1.5.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_4",
+      "node_code": "3.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_5",
+      "node_code": "3.3.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_5",
+      "node_code": "3.4.2.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_6",
+      "node_code": "1.4.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_7",
+      "node_code": "1.6.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_7",
+      "node_code": "1.3.1.4",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_8",
+      "node_code": "1.4.1.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_9",
+      "node_code": "2.3.1.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_10",
+      "node_code": "2.3.1.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_11",
+      "node_code": "5.1.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_11",
+      "node_code": "5.2.3.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_36_1",
+      "node_code": "1.3.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_36_1",
+      "node_code": "1.4.1.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_36_2",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_36_3",
+      "node_code": "2.4.4.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_36_4",
+      "node_code": "4.2.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_36_4",
+      "node_code": "3.3.2.3",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_40_2",
+      "node_code": "4.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_41_1",
+      "node_code": "3.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2014_41_1",
+      "node_code": "2.4.4.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_1",
+      "node_code": "3.5.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_2",
+      "node_code": "3.5.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_2",
+      "node_code": "1.5.1.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_3",
+      "node_code": "2.2.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_4",
+      "node_code": "1.4.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_5",
+      "node_code": "1.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_5",
+      "node_code": "1.6.1.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_6",
+      "node_code": "2.1.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_7",
+      "node_code": "2.2.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_8",
+      "node_code": "3.1.1.7",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_9",
+      "node_code": "3.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_9",
+      "node_code": "1.6.1.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_10",
+      "node_code": "3.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_11",
+      "node_code": "2.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_36_1",
+      "node_code": "2.3.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_36_2",
+      "node_code": "4.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_36_3",
+      "node_code": "3.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_36_4",
+      "node_code": "5.1.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_36_4",
+      "node_code": "4.2.1.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_40_2",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2015_41_1",
+      "node_code": "4.2.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_1",
+      "node_code": "3.1.1.7",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_2",
+      "node_code": "4.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_3",
+      "node_code": "3.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_3",
+      "node_code": "1.2.2.3",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_4",
+      "node_code": "3.2.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_5",
+      "node_code": "1.4.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_6",
+      "node_code": "1.4.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_7",
+      "node_code": "1.5.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_7",
+      "node_code": "1.2.2.3",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_8",
+      "node_code": "3.5.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_9",
+      "node_code": "3.5.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_10",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_11",
+      "node_code": "2.3.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_36_1",
+      "node_code": "3.5.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_36_2",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_36_2",
+      "node_code": "1.3.1.4",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_36_3",
+      "node_code": "2.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_36_3",
+      "node_code": "4.3.2.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_36_4",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_40_2",
+      "node_code": "2.4.4.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2016_41_1",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_1",
+      "node_code": "3.1.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_2",
+      "node_code": "3.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_2",
+      "node_code": "1.6.1.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_3",
+      "node_code": "3.3.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_4",
+      "node_code": "4.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_5",
+      "node_code": "3.1.1.7",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_6",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_7",
+      "node_code": "2.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_8",
+      "node_code": "3.5.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_9",
+      "node_code": "2.3.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_10",
+      "node_code": "4.1.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_11",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_36_1",
+      "node_code": "1.4.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_36_2",
+      "node_code": "3.2.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_36_3",
+      "node_code": "3.4.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_36_4",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_40_1",
+      "node_code": "2.2.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_40_1",
+      "node_code": "2.4.4.4",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_41_1",
+      "node_code": "3.5.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2017_41_1",
+      "node_code": "3.3.2.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_1",
+      "node_code": "3.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_2",
+      "node_code": "3.2.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_3",
+      "node_code": "2.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_4",
+      "node_code": "3.5.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_5",
+      "node_code": "3.5.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_6",
+      "node_code": "3.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_7",
+      "node_code": "3.3.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_8",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_9",
+      "node_code": "2.2.1.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_10",
+      "node_code": "2.2.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_11",
+      "node_code": "2.2.1.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_36_1",
+      "node_code": "2.3.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_36_2",
+      "node_code": "3.5.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_36_2",
+      "node_code": "1.5.1.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_36_3",
+      "node_code": "3.4.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_36_3",
+      "node_code": "3.3.2.3",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_36_4",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_40_1",
+      "node_code": "2.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2018_41_1",
+      "node_code": "2.2.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_1",
+      "node_code": "2.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_2",
+      "node_code": "1.4.1.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_3",
+      "node_code": "3.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_4",
+      "node_code": "4.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_5",
+      "node_code": "4.3.3.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_6",
+      "node_code": "3.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_7",
+      "node_code": "3.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_8",
+      "node_code": "2.2.1.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_9",
+      "node_code": "3.3.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_10",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_11",
+      "node_code": "3.2.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_36_1",
+      "node_code": "1.6.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_36_1",
+      "node_code": "3.2.2.3",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_36_2",
+      "node_code": "4.3.3.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_36_3",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_36_4",
+      "node_code": "3.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_40_2",
+      "node_code": "2.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2019_41_1",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_1",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_2",
+      "node_code": "3.5.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_3",
+      "node_code": "3.2.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_3",
+      "node_code": "1.1.4.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_4",
+      "node_code": "3.2.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_5",
+      "node_code": "1.1.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_6",
+      "node_code": "3.4.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_7",
+      "node_code": "3.3.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_8",
+      "node_code": "1.2.2.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_9",
+      "node_code": "2.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_10",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_11",
+      "node_code": "2.3.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_12",
+      "node_code": "2.3.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_13",
+      "node_code": "2.2.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_14",
+      "node_code": "4.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_15",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_15",
+      "node_code": "2.4.4.4",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_16_1",
+      "node_code": "1.4.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_16_2",
+      "node_code": "1.4.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_16_2",
+      "node_code": "1.6.1.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_16_3",
+      "node_code": "2.4.3.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_16_3",
+      "node_code": "4.2.3.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_17_1",
+      "node_code": "1.3.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_17_2",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_17_2",
+      "node_code": "2.4.4.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_17_3",
+      "node_code": "3.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_17_3",
+      "node_code": "1.6.1.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_18_1",
+      "node_code": "1.3.2.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_18_1",
+      "node_code": "1.4.1.4",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_18_2",
+      "node_code": "2.3.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_19_1",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_19_2",
+      "node_code": "4.1.3.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_19_3",
+      "node_code": "2.2.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_20_1",
+      "node_code": "2.4.4.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_20_2",
+      "node_code": "3.5.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_20_2",
+      "node_code": "1.5.1.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_20_3",
+      "node_code": "1.2.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2020_20_3",
+      "node_code": "3.5.1.4",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_1",
+      "node_code": "1.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_2",
+      "node_code": "1.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_3",
+      "node_code": "1.2.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_4",
+      "node_code": "3.1.1.6",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_5",
+      "node_code": "3.2.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_6",
+      "node_code": "3.2.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_7",
+      "node_code": "3.5.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_8",
+      "node_code": "2.1.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_9",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_10",
+      "node_code": "3.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_11",
+      "node_code": "2.2.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_12",
+      "node_code": "1.4.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_13",
+      "node_code": "2.2.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_14",
+      "node_code": "4.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_15",
+      "node_code": "3.2.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_16_1",
+      "node_code": "1.3.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_16_1",
+      "node_code": "1.4.1.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_16_2",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_16_3",
+      "node_code": "1.4.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_17_1",
+      "node_code": "5.1.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_17_1",
+      "node_code": "3.2.2.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_17_2",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_17_3",
+      "node_code": "2.2.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_17_3",
+      "node_code": "2.3.1.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_18_1",
+      "node_code": "1.5.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_18_1",
+      "node_code": "3.5.2.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_18_2",
+      "node_code": "2.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_19_1",
+      "node_code": "2.3.1.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_19_2",
+      "node_code": "4.2.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_20_1",
+      "node_code": "1.3.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_20_1",
+      "node_code": "2.4.4.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_20_2",
+      "node_code": "2.4.4.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2021_20_3",
+      "node_code": "2.4.4.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_1",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_2",
+      "node_code": "3.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_3",
+      "node_code": "1.6.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_4",
+      "node_code": "1.5.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_5",
+      "node_code": "3.2.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_6",
+      "node_code": "3.2.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_7",
+      "node_code": "3.5.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_8",
+      "node_code": "3.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_9",
+      "node_code": "1.5.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_10",
+      "node_code": "1.4.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_11",
+      "node_code": "2.3.1.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_12",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_13",
+      "node_code": "2.3.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_14",
+      "node_code": "3.5.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_15",
+      "node_code": "4.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_16_1",
+      "node_code": "3.4.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_16_1",
+      "node_code": "1.3.1.4",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_16_2",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_16_3",
+      "node_code": "1.3.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_16_3",
+      "node_code": "5.1.3.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_17_1",
+      "node_code": "3.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_17_2",
+      "node_code": "1.4.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_18_1",
+      "node_code": "1.5.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_18_1",
+      "node_code": "3.3.2.3",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_18_2",
+      "node_code": "3.4.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_18_3",
+      "node_code": "5.2.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_19_1",
+      "node_code": "2.2.3.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_19_2",
+      "node_code": "2.2.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_19_3",
+      "node_code": "2.2.1.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_20",
+      "node_code": "2.2.3.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2022_20",
+      "node_code": "4.1.3.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_1",
+      "node_code": "3.1.1.8",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_2",
+      "node_code": "1.2.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_3",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_4",
+      "node_code": "3.5.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_5",
+      "node_code": "3.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_6",
+      "node_code": "3.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_7",
+      "node_code": "5.2.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_8",
+      "node_code": "3.1.1.7",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_9",
+      "node_code": "3.4.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_10",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_11",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_12",
+      "node_code": "5.1.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_13",
+      "node_code": "4.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_14",
+      "node_code": "3.4.3.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_15",
+      "node_code": "2.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_16_1",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_16_2",
+      "node_code": "1.3.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_16_3",
+      "node_code": "1.3.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_16_3",
+      "node_code": "2.4.4.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_17_1",
+      "node_code": "3.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_17_2",
+      "node_code": "1.4.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_17_2",
+      "node_code": "3.4.2.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_17_3",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_18_1",
+      "node_code": "5.2.3.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_18_2",
+      "node_code": "5.2.3.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_18_2",
+      "node_code": "5.2.1.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_19_1",
+      "node_code": "3.5.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_19_1",
+      "node_code": "1.5.1.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_19_2",
+      "node_code": "2.4.4.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_19_3",
+      "node_code": "1.5.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_19_3",
+      "node_code": "5.2.2.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_20",
+      "node_code": "2.2.1.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2023_20",
+      "node_code": "2.4.4.3",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_1",
+      "node_code": "1.5.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_2",
+      "node_code": "3.1.1.8",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_3",
+      "node_code": "3.1.1.7",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_4",
+      "node_code": "2.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_5",
+      "node_code": "2.3.1.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_6",
+      "node_code": "1.2.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_7",
+      "node_code": "3.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_8",
+      "node_code": "2.2.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_9",
+      "node_code": "3.2.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_10",
+      "node_code": "1.1.4.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_11",
+      "node_code": "4.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_12",
+      "node_code": "2.2.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_13",
+      "node_code": "5.2.3.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_13",
+      "node_code": "3.4.2.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_14",
+      "node_code": "3.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_14",
+      "node_code": "3.4.2.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_15",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_16_1",
+      "node_code": "5.1.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_16_2",
+      "node_code": "1.6.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_16_3",
+      "node_code": "3.5.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_16_3",
+      "node_code": "1.5.1.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_17_1",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_17_1",
+      "node_code": "2.4.4.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_17_2",
+      "node_code": "4.3.3.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_18_1",
+      "node_code": "5.2.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_18_2",
+      "node_code": "4.1.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_18_3",
+      "node_code": "5.2.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_19_1",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_19_2",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_19_3",
+      "node_code": "2.4.4.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_20",
+      "node_code": "2.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2024_20",
+      "node_code": "4.1.3.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_1",
+      "node_code": "3.1.1.8",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_2",
+      "node_code": "3.5.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_3",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_4",
+      "node_code": "3.3.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_5",
+      "node_code": "5.1.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_6",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_7",
+      "node_code": "2.3.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_8",
+      "node_code": "3.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_9",
+      "node_code": "3.2.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_10",
+      "node_code": "3.2.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_11",
+      "node_code": "1.5.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_11",
+      "node_code": "3.5.2.1",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_12",
+      "node_code": "3.3.2.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_13",
+      "node_code": "4.3.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_14",
+      "node_code": "4.2.3.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_15",
+      "node_code": "4.2.3.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_16_1",
+      "node_code": "1.3.1.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_16_1",
+      "node_code": "1.4.1.2",
+      "role": "secondary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_16_2",
+      "node_code": "2.4.4.4",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_16_3",
+      "node_code": "1.6.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_17_1",
+      "node_code": "2.3.2.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_17_2",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_18_1",
+      "node_code": "3.3.2.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_18_2",
+      "node_code": "1.5.1.1",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_18_3",
+      "node_code": "2.2.2.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_19_1",
+      "node_code": "2.3.1.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_19_2",
+      "node_code": "2.2.1.3",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_19_3",
+      "node_code": "2.3.1.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    },
+    {
+      "question_id": "2025_20",
+      "node_code": "5.1.3.2",
+      "role": "primary",
+      "scope": "point",
+      "kb_version": "V1.0",
+      "tagged_by": "manual-draft",
+      "tagged_at": "2026-12-12"
+    }
+  ]
+}

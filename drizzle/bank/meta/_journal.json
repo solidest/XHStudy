@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797064985892,
+      "tag": "0000_mute_wendell_vaughn",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797068516167,
+      "tag": "0001_vengeful_carnage",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797071951903,
+      "tag": "0002_minor_junta",
+      "breakpoints": true
+    }
+  ]
+}

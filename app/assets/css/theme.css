@@ -1,0 +1,104 @@
+/* ==========================================================================
+   设计令牌（单一来源）— shadcn 语义色 + 五大模块图表色
+   图表（ECharts）主题从本文件同一组变量派生，保证配色一致（技术栈 §2.1）
+   ========================================================================== */
+
+:root {
+  --background: #ffffff;
+  --foreground: #1a1f24;
+  --card: #ffffff;
+  --card-foreground: #1a1f24;
+  --popover: #ffffff;
+  --popover-foreground: #1a1f24;
+  --primary: #0f766e; /* 品牌主色：青绿（地理/自然） */
+  --primary-foreground: #ffffff;
+  --secondary: #f1f5f9;
+  --secondary-foreground: #0f172a;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+  --accent: #f0fdfa;
+  --accent-foreground: #0f766e;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --ring: #0d9488;
+  --radius: 0.5rem;
+
+  /* 五大一级模块颜色（图表 + 图例共用） */
+  --chart-1: #0ea5e9; /* 1 地球与自然环境 */
+  --chart-2: #f59e0b; /* 2 人口与人文地理 */
+  --chart-3: #10b981; /* 3 自然地理基础 */
+  --chart-4: #8b5cf6; /* 4 区域发展 */
+  --chart-5: #ef4444; /* 5 资源环境与国家安全 */
+}
+
+.dark {
+  --background: #0f1419;
+  --foreground: #e6edf3;
+  --card: #151b23;
+  --card-foreground: #e6edf3;
+  --popover: #151b23;
+  --popover-foreground: #e6edf3;
+  --primary: #14b8a6;
+  --primary-foreground: #052e2b;
+  --secondary: #212a35;
+  --secondary-foreground: #e6edf3;
+  --muted: #212a35;
+  --muted-foreground: #8b98a5;
+  --accent: #123c39;
+  --accent-foreground: #5eead4;
+  --destructive: #f87171;
+  --destructive-foreground: #1a1f24;
+  --border: #2d3742;
+  --input: #2d3742;
+  --ring: #14b8a6;
+
+  --chart-1: #38bdf8;
+  --chart-2: #fbbf24;
+  --chart-3: #34d399;
+  --chart-4: #a78bfa;
+  --chart-5: #f87171;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}

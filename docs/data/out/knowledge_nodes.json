@@ -1,0 +1,2245 @@
+{
+  "kb_version": "V1.0",
+  "nodes": [
+    {
+      "node_code": "root",
+      "name": "地理高考知识体系",
+      "level": 0,
+      "parent_code": null,
+      "module_code": "root",
+      "description": "依据《普通高中地理课程标准（2017年版2020年修订）》整理，共 5 模块",
+      "sort": 0,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "1",
+      "name": "地球与自然环境",
+      "level": 1,
+      "parent_code": "root",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "1.1",
+      "name": "宇宙中的地球",
+      "level": 2,
+      "parent_code": "1",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "1.1.1",
+      "name": "地球的宇宙环境",
+      "level": 3,
+      "parent_code": "1.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.1.1.1",
+      "name": "天体与天体系统",
+      "level": 4,
+      "parent_code": "1.1.1",
+      "module_code": "1",
+      "description": "总星系→银河系→太阳系→地月系",
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.1.1.2",
+      "name": "太阳系八大行星分类与地球的普通性",
+      "level": 4,
+      "parent_code": "1.1.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.1.1.3",
+      "name": "地球存在生命的条件：适宜的日地距离、质量体积适中",
+      "level": 4,
+      "parent_code": "1.1.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.1.2",
+      "name": "太阳对地球的影响",
+      "level": 3,
+      "parent_code": "1.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.1.2.1",
+      "name": "太阳辐射：能量来源、纬度分布，影响农业与能源",
+      "level": 4,
+      "parent_code": "1.1.2",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.1.2.2",
+      "name": "太阳活动：黑子、耀斑、太阳风",
+      "level": 4,
+      "parent_code": "1.1.2",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.1.2.3",
+      "name": "影响：干扰无线电短波、磁暴、极光",
+      "level": 4,
+      "parent_code": "1.1.2",
+      "module_code": "1",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.1.3",
+      "name": "地球的圈层结构",
+      "level": 3,
+      "parent_code": "1.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.1.3.1",
+      "name": "内部圈层：地壳、地幔、地核",
+      "level": 4,
+      "parent_code": "1.1.3",
+      "module_code": "1",
+      "description": "莫霍面、古登堡面",
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.1.3.2",
+      "name": "岩石圈的范围",
+      "level": 4,
+      "parent_code": "1.1.3",
+      "module_code": "1",
+      "description": "地壳+上地幔顶部",
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.1.3.3",
+      "name": "外部圈层：大气圈、水圈、生物圈",
+      "level": 4,
+      "parent_code": "1.1.3",
+      "module_code": "1",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.1.4",
+      "name": "地球的演化过程",
+      "level": 3,
+      "parent_code": "1.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.1.4.1",
+      "name": "地质年代表：宙—代—纪—世",
+      "level": 4,
+      "parent_code": "1.1.4",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.1.4.2",
+      "name": "前寒武纪、古生代、中生代、新生代的海陆与生物演化",
+      "level": 4,
+      "parent_code": "1.1.4",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.2",
+      "name": "地球上的大气",
+      "level": 2,
+      "parent_code": "1",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "1.2.1",
+      "name": "大气的组成和垂直分层",
+      "level": 3,
+      "parent_code": "1.2",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.2.1.1",
+      "name": "干洁空气、水汽、杂质的组成与作用",
+      "level": 4,
+      "parent_code": "1.2.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.2.1.2",
+      "name": "对流层、平流层、高层大气的特点",
+      "level": 4,
+      "parent_code": "1.2.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.2.1.3",
+      "name": "与生产和生活的联系：逆温、飞机飞行、臭氧层",
+      "level": 4,
+      "parent_code": "1.2.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.2.2",
+      "name": "大气受热过程与热力环流",
+      "level": 3,
+      "parent_code": "1.2",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.2.2.1",
+      "name": "大气对太阳辐射的削弱作用",
+      "level": 4,
+      "parent_code": "1.2.2",
+      "module_code": "1",
+      "description": "吸收、反射、散射",
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.2.2.2",
+      "name": "地面辐射、大气逆辐射与保温作用",
+      "level": 4,
+      "parent_code": "1.2.2",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.2.2.3",
+      "name": "气温日较差、年较差的影响因素",
+      "level": 4,
+      "parent_code": "1.2.2",
+      "module_code": "1",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.2.2.4",
+      "name": "热力环流原理：海陆风、山谷风、城市热岛环流",
+      "level": 4,
+      "parent_code": "1.2.2",
+      "module_code": "1",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.3",
+      "name": "地球上的水",
+      "level": 2,
+      "parent_code": "1",
+      "module_code": "1",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "1.3.1",
+      "name": "水循环的过程与地理意义",
+      "level": 3,
+      "parent_code": "1.3",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.3.1.1",
+      "name": "环节：蒸发、水汽输送、降水、径流、下渗、蒸腾",
+      "level": 4,
+      "parent_code": "1.3.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.3.1.2",
+      "name": "类型：海陆间循环、陆地内循环、海上内循环",
+      "level": 4,
+      "parent_code": "1.3.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.3.1.3",
+      "name": "地理意义：物质迁移、能量交换、塑造地表形态",
+      "level": 4,
+      "parent_code": "1.3.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.3.1.4",
+      "name": "人类活动对水循环环节的影响",
+      "level": 4,
+      "parent_code": "1.3.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.3.2",
+      "name": "海水性质与运动",
+      "level": 3,
+      "parent_code": "1.3",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.3.2.1",
+      "name": "温度：随纬度、深度变化",
+      "level": 4,
+      "parent_code": "1.3.2",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.3.2.2",
+      "name": "盐度：影响因素",
+      "level": 4,
+      "parent_code": "1.3.2",
+      "module_code": "1",
+      "description": "降水量、蒸发量、径流、洋流",
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.3.2.3",
+      "name": "密度与对人类活动的影响",
+      "level": 4,
+      "parent_code": "1.3.2",
+      "module_code": "1",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.3.2.4",
+      "name": "波浪、潮汐、洋流及其影响",
+      "level": 4,
+      "parent_code": "1.3.2",
+      "module_code": "1",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.4",
+      "name": "地貌与地表形态",
+      "level": 2,
+      "parent_code": "1",
+      "module_code": "1",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "1.4.1",
+      "name": "常见地貌的识别与描述",
+      "level": 3,
+      "parent_code": "1.4",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.4.1.1",
+      "name": "喀斯特地貌：石芽、溶洞、峰林、峰丛",
+      "level": 4,
+      "parent_code": "1.4.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.4.1.2",
+      "name": "河流地貌：V形谷、冲积扇、河漫滩、三角洲",
+      "level": 4,
+      "parent_code": "1.4.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.4.1.3",
+      "name": "风沙地貌：风蚀蘑菇、雅丹、沙丘",
+      "level": 4,
+      "parent_code": "1.4.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.4.1.4",
+      "name": "海岸地貌：海蚀崖、沙滩、沙嘴",
+      "level": 4,
+      "parent_code": "1.4.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.4.1.5",
+      "name": "冰川地貌：冰斗、角峰、U形谷、冰碛地貌",
+      "level": 4,
+      "parent_code": "1.4.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 5,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.5",
+      "name": "植被与土壤",
+      "level": 2,
+      "parent_code": "1",
+      "module_code": "1",
+      "description": null,
+      "sort": 5,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "1.5.1",
+      "name": "主要植被与自然环境的关系",
+      "level": 3,
+      "parent_code": "1.5",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.5.1.1",
+      "name": "森林：热带雨林、常绿阔叶林、落叶阔叶林、亚寒带针叶林",
+      "level": 4,
+      "parent_code": "1.5.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.5.1.2",
+      "name": "草原与荒漠植被",
+      "level": 4,
+      "parent_code": "1.5.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.5.1.3",
+      "name": "植被形态对环境的适应",
+      "level": 4,
+      "parent_code": "1.5.1",
+      "module_code": "1",
+      "description": "叶片、根系、茎干",
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.5.2",
+      "name": "土壤的主要形成因素",
+      "level": 3,
+      "parent_code": "1.5",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.5.2.1",
+      "name": "成土母质、气候、生物、地形、时间",
+      "level": 4,
+      "parent_code": "1.5.2",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.5.2.2",
+      "name": "土壤剖面：有机层、腐殖质层、淋溶层、淀积层、母质层",
+      "level": 4,
+      "parent_code": "1.5.2",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.5.2.3",
+      "name": "土壤质地与肥力",
+      "level": 4,
+      "parent_code": "1.5.2",
+      "module_code": "1",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.6",
+      "name": "自然灾害与地理信息技术",
+      "level": 2,
+      "parent_code": "1",
+      "module_code": "1",
+      "description": null,
+      "sort": 6,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "1.6.1",
+      "name": "常见自然灾害",
+      "level": 3,
+      "parent_code": "1.6",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.6.1.1",
+      "name": "气象灾害：洪涝、干旱、台风、寒潮",
+      "level": 4,
+      "parent_code": "1.6.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.6.1.2",
+      "name": "地质地貌灾害：地震、滑坡、泥石流",
+      "level": 4,
+      "parent_code": "1.6.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.6.1.3",
+      "name": "成因分析、分布规律与防灾避灾措施",
+      "level": 4,
+      "parent_code": "1.6.1",
+      "module_code": "1",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.6.2",
+      "name": "地理信息技术的应用",
+      "level": 3,
+      "parent_code": "1.6",
+      "module_code": "1",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "1.6.2.1",
+      "name": "遥感",
+      "level": 4,
+      "parent_code": "1.6.2",
+      "module_code": "1",
+      "description": "RS）、全球卫星导航系统（GNSS）、地理信息系统（GIS",
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2",
+      "name": "人口与人文地理",
+      "level": 1,
+      "parent_code": "root",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "2.1",
+      "name": "人口",
+      "level": 2,
+      "parent_code": "2",
+      "module_code": "2",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "2.1.1",
+      "name": "人口分布与迁移",
+      "level": 3,
+      "parent_code": "2.1",
+      "module_code": "2",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.1.1.1",
+      "name": "人口分布特点及影响因素",
+      "level": 4,
+      "parent_code": "2.1.1",
+      "module_code": "2",
+      "description": "自然、社会经济",
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.1.1.2",
+      "name": "人口迁移：推力—拉力、影响因素",
+      "level": 4,
+      "parent_code": "2.1.1",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.1.1.3",
+      "name": "人口迁移对迁出地与迁入地的影响",
+      "level": 4,
+      "parent_code": "2.1.1",
+      "module_code": "2",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.1.2",
+      "name": "资源环境承载力与人口合理容量",
+      "level": 3,
+      "parent_code": "2.1",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.1.2.1",
+      "name": "制约因素：自然资源、科技发展水平、消费水平",
+      "level": 4,
+      "parent_code": "2.1.2",
+      "module_code": "2",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.1.2.2",
+      "name": "两者区别：最大承载量与最适宜人口数量",
+      "level": 4,
+      "parent_code": "2.1.2",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.2",
+      "name": "城镇和乡村",
+      "level": 2,
+      "parent_code": "2",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "2.2.1",
+      "name": "城乡内部空间结构",
+      "level": 3,
+      "parent_code": "2.2",
+      "module_code": "2",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.2.1.1",
+      "name": "城市功能区：住宅区、商业区、工业区",
+      "level": 4,
+      "parent_code": "2.2.1",
+      "module_code": "2",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.2.1.2",
+      "name": "乡村聚落形态与内部空间",
+      "level": 4,
+      "parent_code": "2.2.1",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.2.1.3",
+      "name": "影响功能分区的主要因素；合理利用城乡空间的意义",
+      "level": 4,
+      "parent_code": "2.2.1",
+      "module_code": "2",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.2.2",
+      "name": "地域文化与城乡景观",
+      "level": 3,
+      "parent_code": "2.2",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.2.2.1",
+      "name": "地域文化的含义与特点",
+      "level": 4,
+      "parent_code": "2.2.2",
+      "module_code": "2",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.2.2.2",
+      "name": "在建筑、服饰、饮食、聚落格局上的体现",
+      "level": 4,
+      "parent_code": "2.2.2",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.2.3",
+      "name": "城镇化",
+      "level": 3,
+      "parent_code": "2.2",
+      "module_code": "2",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.2.3.1",
+      "name": "衡量指标、发展阶段",
+      "level": 4,
+      "parent_code": "2.2.3",
+      "module_code": "2",
+      "description": "初期—加速—后期",
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.2.3.2",
+      "name": "发达国家与发展中国家城镇化的差异",
+      "level": 4,
+      "parent_code": "2.2.3",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.2.3.3",
+      "name": "城镇化的问题与利弊",
+      "level": 4,
+      "parent_code": "2.2.3",
+      "module_code": "2",
+      "description": "城市病",
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.3",
+      "name": "产业区位选择",
+      "level": 2,
+      "parent_code": "2",
+      "module_code": "2",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "2.3.1",
+      "name": "工业、农业、服务业的区位因素",
+      "level": 3,
+      "parent_code": "2.3",
+      "module_code": "2",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.3.1.1",
+      "name": "农业区位：自然因素（气候、地形、土壤、水源）+ 社会经济因素",
+      "level": 4,
+      "parent_code": "2.3.1",
+      "module_code": "2",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.3.1.2",
+      "name": "工业区位：原料、市场、动力、劳动力、技术、交通、政策",
+      "level": 4,
+      "parent_code": "2.3.1",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.3.1.3",
+      "name": "服务业区位：市场、交通、劳动力、集聚",
+      "level": 4,
+      "parent_code": "2.3.1",
+      "module_code": "2",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.3.1.4",
+      "name": "区位因素的变化与产业布局调整",
+      "level": 4,
+      "parent_code": "2.3.1",
+      "module_code": "2",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.3.2",
+      "name": "运输方式与交通布局",
+      "level": 3,
+      "parent_code": "2.3",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.3.2.1",
+      "name": "五种运输方式的特点比较",
+      "level": 4,
+      "parent_code": "2.3.2",
+      "module_code": "2",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.3.2.2",
+      "name": "交通布局的变化对聚落、商业、区域发展的影响",
+      "level": 4,
+      "parent_code": "2.3.2",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.3.2.3",
+      "name": "交通与区域发展的相互关系",
+      "level": 4,
+      "parent_code": "2.3.2",
+      "module_code": "2",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4",
+      "name": "环境与发展",
+      "level": 2,
+      "parent_code": "2",
+      "module_code": "2",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "2.4.1",
+      "name": "国家重大发展战略的地理背景",
+      "level": 3,
+      "parent_code": "2.4",
+      "module_code": "2",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.1.1",
+      "name": "运用专题地图分析京津冀、长江经济带、粤港澳等",
+      "level": 4,
+      "parent_code": "2.4.1",
+      "module_code": "2",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.2",
+      "name": "国家海洋权益与海洋发展战略",
+      "level": 3,
+      "parent_code": "2.4",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.2.1",
+      "name": "内水、领海、毗连区、专属经济区、大陆架",
+      "level": 4,
+      "parent_code": "2.4.2",
+      "module_code": "2",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.2.2",
+      "name": "国家海洋发展战略及建设海洋强国的重要意义",
+      "level": 4,
+      "parent_code": "2.4.2",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.3",
+      "name": "南海诸岛与钓鱼岛的领土主权",
+      "level": 3,
+      "parent_code": "2.4",
+      "module_code": "2",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.3.1",
+      "name": "南海诸岛是中国领土的组成部分；钓鱼岛及其附属岛屿是中国固有领土，中国对其拥有无可争辩的主权",
+      "level": 4,
+      "parent_code": "2.4.3",
+      "module_code": "2",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.3.2",
+      "name": "维护国家领土主权和海洋权益的重要性",
+      "level": 4,
+      "parent_code": "2.4.3",
+      "module_code": "2",
+      "description": "结合海洋争端事件",
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.4",
+      "name": "环境问题与可持续发展",
+      "level": 3,
+      "parent_code": "2.4",
+      "module_code": "2",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.4.1",
+      "name": "主要环境问题：资源短缺、生态破坏、环境污染",
+      "level": 4,
+      "parent_code": "2.4.4",
+      "module_code": "2",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.4.2",
+      "name": "人地关系思想演变",
+      "level": 4,
+      "parent_code": "2.4.4",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.4.3",
+      "name": "可持续发展内涵：生态、经济、社会三个维度",
+      "level": 4,
+      "parent_code": "2.4.4",
+      "module_code": "2",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.4.4",
+      "name": "实现途径：循环经济、清洁生产、生态农业",
+      "level": 4,
+      "parent_code": "2.4.4",
+      "module_code": "2",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.5",
+      "name": "地理信息技术的应用（人文）",
+      "level": 3,
+      "parent_code": "2.4",
+      "module_code": "2",
+      "description": null,
+      "sort": 5,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.5.1",
+      "name": "运用RS、GNSS、GIS获取与分析人口、城镇、产业等人文地理数据",
+      "level": 4,
+      "parent_code": "2.4.5",
+      "module_code": "2",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.5.2",
+      "name": "遥感影像判读城市扩张、土地利用变化",
+      "level": 4,
+      "parent_code": "2.4.5",
+      "module_code": "2",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "2.4.5.3",
+      "name": "GIS空间分析在区位选择与规划中的应用",
+      "level": 4,
+      "parent_code": "2.4.5",
+      "module_code": "2",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3",
+      "name": "自然地理基础",
+      "level": 1,
+      "parent_code": "root",
+      "module_code": "3",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "3.1",
+      "name": "地球运动",
+      "level": 2,
+      "parent_code": "3",
+      "module_code": "3",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "3.1.1",
+      "name": "地球运动的地理意义",
+      "level": 3,
+      "parent_code": "3.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.1.1.1",
+      "name": "地球自转与公转的方向、周期、速度",
+      "level": 4,
+      "parent_code": "3.1.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.1.1.2",
+      "name": "黄赤交角及其影响",
+      "level": 4,
+      "parent_code": "3.1.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.1.1.3",
+      "name": "昼夜交替与晨昏线判读",
+      "level": 4,
+      "parent_code": "3.1.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.1.1.4",
+      "name": "地方时、区时计算与日期变更",
+      "level": 4,
+      "parent_code": "3.1.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.1.1.5",
+      "name": "水平运动物体的偏转",
+      "level": 4,
+      "parent_code": "3.1.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 5,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.1.1.6",
+      "name": "正午太阳高度的分布与季节变化",
+      "level": 4,
+      "parent_code": "3.1.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 6,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.1.1.7",
+      "name": "昼夜长短的变化规律",
+      "level": 4,
+      "parent_code": "3.1.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 7,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.1.1.8",
+      "name": "四季更替与五带划分",
+      "level": 4,
+      "parent_code": "3.1.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 8,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.2",
+      "name": "岩石圈与地表形态",
+      "level": 2,
+      "parent_code": "3",
+      "module_code": "3",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "3.2.1",
+      "name": "岩石圈物质循环",
+      "level": 3,
+      "parent_code": "3.2",
+      "module_code": "3",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.2.1.1",
+      "name": "岩浆岩、沉积岩、变质岩的转化",
+      "level": 4,
+      "parent_code": "3.2.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.2.1.2",
+      "name": "三大类岩石的识别特征",
+      "level": 4,
+      "parent_code": "3.2.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.2.2",
+      "name": "内力与外力作用",
+      "level": 3,
+      "parent_code": "3.2",
+      "module_code": "3",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.2.2.1",
+      "name": "内力：地壳运动、岩浆活动、变质作用、地震",
+      "level": 4,
+      "parent_code": "3.2.2",
+      "module_code": "3",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.2.2.2",
+      "name": "地质构造：褶皱（背斜、向斜）、断层及其实践意义",
+      "level": 4,
+      "parent_code": "3.2.2",
+      "module_code": "3",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.2.2.3",
+      "name": "板块构造学说与宏观地貌格局",
+      "level": 4,
+      "parent_code": "3.2.2",
+      "module_code": "3",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.2.2.4",
+      "name": "外力：风化、侵蚀、搬运、堆积、固结成岩",
+      "level": 4,
+      "parent_code": "3.2.2",
+      "module_code": "3",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.2.2.5",
+      "name": "人类活动与地表形态的关系",
+      "level": 4,
+      "parent_code": "3.2.2",
+      "module_code": "3",
+      "description": null,
+      "sort": 5,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.3",
+      "name": "大气运动与天气气候",
+      "level": 2,
+      "parent_code": "3",
+      "module_code": "3",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "3.3.1",
+      "name": "天气系统",
+      "level": 3,
+      "parent_code": "3.3",
+      "module_code": "3",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.3.1.1",
+      "name": "锋：冷锋、暖锋、准静止锋的天气特征",
+      "level": 4,
+      "parent_code": "3.3.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.3.1.2",
+      "name": "低压（气旋）与高压（反气旋）的气流与天气",
+      "level": 4,
+      "parent_code": "3.3.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.3.1.3",
+      "name": "锋面气旋的判读",
+      "level": 4,
+      "parent_code": "3.3.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.3.1.4",
+      "name": "简易天气图的判读，解释常见天气现象的成因",
+      "level": 4,
+      "parent_code": "3.3.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.3.2",
+      "name": "气压带、风带与气候",
+      "level": 3,
+      "parent_code": "3.3",
+      "module_code": "3",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.3.2.1",
+      "name": "三圈环流与七个气压带、六个风带的分布",
+      "level": 4,
+      "parent_code": "3.3.2",
+      "module_code": "3",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.3.2.2",
+      "name": "气压带风带的季节移动",
+      "level": 4,
+      "parent_code": "3.3.2",
+      "module_code": "3",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.3.2.3",
+      "name": "气压带风带对气候形成的作用；主要气候类型的成因、分布、特征",
+      "level": 4,
+      "parent_code": "3.3.2",
+      "module_code": "3",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.3.2.4",
+      "name": "气候对自然地理景观形成的影响",
+      "level": 4,
+      "parent_code": "3.3.2",
+      "module_code": "3",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.4",
+      "name": "水圈与水循环",
+      "level": 2,
+      "parent_code": "3",
+      "module_code": "3",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "3.4.1",
+      "name": "陆地水体之间的相互关系",
+      "level": 3,
+      "parent_code": "3.4",
+      "module_code": "3",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.4.1.1",
+      "name": "河流、湖泊、地下水、冰川的补给关系",
+      "level": 4,
+      "parent_code": "3.4.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.4.1.2",
+      "name": "河流的补给类型与水文特征",
+      "level": 4,
+      "parent_code": "3.4.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.4.1.3",
+      "name": "地下水与河湖水的互补关系",
+      "level": 4,
+      "parent_code": "3.4.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.4.2",
+      "name": "世界洋流",
+      "level": 3,
+      "parent_code": "3.4",
+      "module_code": "3",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.4.2.1",
+      "name": "洋流的分类与分布规律",
+      "level": 4,
+      "parent_code": "3.4.2",
+      "module_code": "3",
+      "description": "中低纬、中高纬环流",
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.4.2.2",
+      "name": "洋流对地理环境和人类活动的影响",
+      "level": 4,
+      "parent_code": "3.4.2",
+      "module_code": "3",
+      "description": "气候、渔场、航行、污染",
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.4.2.3",
+      "name": "秘鲁寒流与上升流渔场成因",
+      "level": 4,
+      "parent_code": "3.4.2",
+      "module_code": "3",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.4.3",
+      "name": "海—气相互作用",
+      "level": 3,
+      "parent_code": "3.4",
+      "module_code": "3",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.4.3.1",
+      "name": "海—气相互作用对全球水热平衡的影响",
+      "level": 4,
+      "parent_code": "3.4.3",
+      "module_code": "3",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.4.3.2",
+      "name": "厄尔尼诺、拉尼娜现象的形成与影响",
+      "level": 4,
+      "parent_code": "3.4.3",
+      "module_code": "3",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.5",
+      "name": "自然环境的整体性与差异性",
+      "level": 2,
+      "parent_code": "3",
+      "module_code": "3",
+      "description": null,
+      "sort": 5,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "3.5.1",
+      "name": "整体性与地域分异规律",
+      "level": 3,
+      "parent_code": "3.5",
+      "module_code": "3",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.5.1.1",
+      "name": "整体性的表现：要素相互联系、相互制约",
+      "level": 4,
+      "parent_code": "3.5.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.5.1.2",
+      "name": "由赤道到两极的地域分异",
+      "level": 4,
+      "parent_code": "3.5.1",
+      "module_code": "3",
+      "description": "纬度地带性",
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.5.1.3",
+      "name": "从沿海到内陆的地域分异",
+      "level": 4,
+      "parent_code": "3.5.1",
+      "module_code": "3",
+      "description": "干湿度地带性",
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.5.1.4",
+      "name": "山地的垂直地域分异与雪线、林线",
+      "level": 4,
+      "parent_code": "3.5.1",
+      "module_code": "3",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.5.2",
+      "name": "非地带性现象",
+      "level": 3,
+      "parent_code": "3.5",
+      "module_code": "3",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "3.5.2.1",
+      "name": "地形、洋流、海陆分布导致的局部差异",
+      "level": 4,
+      "parent_code": "3.5.2",
+      "module_code": "3",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4",
+      "name": "区域发展",
+      "level": 1,
+      "parent_code": "root",
+      "module_code": "4",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "4.1",
+      "name": "区域与区域发展",
+      "level": 2,
+      "parent_code": "4",
+      "module_code": "4",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "4.1.1",
+      "name": "区域的含义及类型",
+      "level": 3,
+      "parent_code": "4.1",
+      "module_code": "4",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.1.1.1",
+      "name": "区域的概念与基本特征",
+      "level": 4,
+      "parent_code": "4.1.1",
+      "module_code": "4",
+      "description": "整体性、差异性、开放性",
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.1.1.2",
+      "name": "自然区域、行政区域、经济区域等的划分",
+      "level": 4,
+      "parent_code": "4.1.1",
+      "module_code": "4",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.1.2",
+      "name": "区域发展的异同",
+      "level": 3,
+      "parent_code": "4.1",
+      "module_code": "4",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.1.2.1",
+      "name": "从地理环境整体性和区域关联角度比较",
+      "level": 4,
+      "parent_code": "4.1.2",
+      "module_code": "4",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.1.2.2",
+      "name": "因地制宜对区域发展的意义",
+      "level": 4,
+      "parent_code": "4.1.2",
+      "module_code": "4",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.1.3",
+      "name": "大都市的辐射功能",
+      "level": 3,
+      "parent_code": "4.1",
+      "module_code": "4",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.1.3.1",
+      "name": "区域空间组织与空间结构",
+      "level": 4,
+      "parent_code": "4.1.3",
+      "module_code": "4",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.1.3.2",
+      "name": "大都市对周边地区的辐射带动作用",
+      "level": 4,
+      "parent_code": "4.1.3",
+      "module_code": "4",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.2",
+      "name": "区域发展路径",
+      "level": 2,
+      "parent_code": "4",
+      "module_code": "4",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "4.2.1",
+      "name": "产业结构变化",
+      "level": 3,
+      "parent_code": "4.2",
+      "module_code": "4",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.2.1.1",
+      "name": "三次产业结构演变规律",
+      "level": 4,
+      "parent_code": "4.2.1",
+      "module_code": "4",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.2.1.2",
+      "name": "某地区产业结构变化的过程与原因",
+      "level": 4,
+      "parent_code": "4.2.1",
+      "module_code": "4",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.2.2",
+      "name": "资源枯竭型城市转型",
+      "level": 3,
+      "parent_code": "4.2",
+      "module_code": "4",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.2.2.1",
+      "name": "资源型城市发展生命周期",
+      "level": 4,
+      "parent_code": "4.2.2",
+      "module_code": "4",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.2.2.2",
+      "name": "发展方向的调整与产业转型",
+      "level": 4,
+      "parent_code": "4.2.2",
+      "module_code": "4",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.2.3",
+      "name": "生态脆弱区综合治理",
+      "level": 3,
+      "parent_code": "4.2",
+      "module_code": "4",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.2.3.1",
+      "name": "生态脆弱区的环境与发展问题",
+      "level": 4,
+      "parent_code": "4.2.3",
+      "module_code": "4",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.2.3.2",
+      "name": "综合治理措施：生物措施、工程措施、管理措施",
+      "level": 4,
+      "parent_code": "4.2.3",
+      "module_code": "4",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.3",
+      "name": "区域协调与国际合作",
+      "level": 2,
+      "parent_code": "4",
+      "module_code": "4",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "4.3.1",
+      "name": "产业转移与资源跨区域调配",
+      "level": 3,
+      "parent_code": "4.3",
+      "module_code": "4",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.3.1.1",
+      "name": "产业转移的原因与对转出地、转入地的影响",
+      "level": 4,
+      "parent_code": "4.3.1",
+      "module_code": "4",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.3.1.2",
+      "name": "资源跨区域调配",
+      "level": 4,
+      "parent_code": "4.3.1",
+      "module_code": "4",
+      "description": "南水北调、西气东输、西电东送",
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.3.1.3",
+      "name": "对区域发展的影响",
+      "level": 4,
+      "parent_code": "4.3.1",
+      "module_code": "4",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.3.2",
+      "name": "流域内部协作开发",
+      "level": 3,
+      "parent_code": "4.3",
+      "module_code": "4",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.3.2.1",
+      "name": "流域整体性、上下游协作开发水资源",
+      "level": 4,
+      "parent_code": "4.3.2",
+      "module_code": "4",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.3.2.2",
+      "name": "流域内环境保护与综合治理及其意义",
+      "level": 4,
+      "parent_code": "4.3.2",
+      "module_code": "4",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.3.3",
+      "name": "“一带一路”与国际合作",
+      "level": 3,
+      "parent_code": "4.3",
+      "module_code": "4",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.3.3.1",
+      "name": "结合“一带一路”建设说明国际合作的重要意义",
+      "level": 4,
+      "parent_code": "4.3.3",
+      "module_code": "4",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "4.3.3.2",
+      "name": "区域协调发展与共同发展",
+      "level": 4,
+      "parent_code": "4.3.3",
+      "module_code": "4",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5",
+      "name": "资源、环境与国家安全",
+      "level": 1,
+      "parent_code": "root",
+      "module_code": "5",
+      "description": null,
+      "sort": 5,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "5.1",
+      "name": "自然资源与人类活动",
+      "level": 2,
+      "parent_code": "5",
+      "module_code": "5",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "5.1.1",
+      "name": "自然资源的属性与人类活动",
+      "level": 3,
+      "parent_code": "5.1",
+      "module_code": "5",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.1.1.1",
+      "name": "数量、质量、空间分布特征",
+      "level": 4,
+      "parent_code": "5.1.1",
+      "module_code": "5",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.1.1.2",
+      "name": "对生产生活与区域发展的影响",
+      "level": 4,
+      "parent_code": "5.1.1",
+      "module_code": "5",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.1.2",
+      "name": "战略性矿产资源",
+      "level": 3,
+      "parent_code": "5.1",
+      "module_code": "5",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.1.2.1",
+      "name": "分布特点与开发利用现状",
+      "level": 4,
+      "parent_code": "5.1.2",
+      "module_code": "5",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.1.2.2",
+      "name": "资源安全与供应保障",
+      "level": 4,
+      "parent_code": "5.1.2",
+      "module_code": "5",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.1.3",
+      "name": "耕地资源与粮食安全",
+      "level": 3,
+      "parent_code": "5.1",
+      "module_code": "5",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.1.3.1",
+      "name": "中国耕地资源分布与开发利用现状",
+      "level": 4,
+      "parent_code": "5.1.3",
+      "module_code": "5",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.1.3.2",
+      "name": "耕地保护与粮食安全的关系、藏粮于地",
+      "level": 4,
+      "parent_code": "5.1.3",
+      "module_code": "5",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.1.4",
+      "name": "海洋空间资源开发",
+      "level": 3,
+      "parent_code": "5.1",
+      "module_code": "5",
+      "description": null,
+      "sort": 4,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.1.4.1",
+      "name": "海洋空间资源的类型与开发方式",
+      "level": 4,
+      "parent_code": "5.1.4",
+      "module_code": "5",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.1.4.2",
+      "name": "对国家安全的影响",
+      "level": 4,
+      "parent_code": "5.1.4",
+      "module_code": "5",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.2",
+      "name": "环境安全",
+      "level": 2,
+      "parent_code": "5",
+      "module_code": "5",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "5.2.1",
+      "name": "碳排放与碳减排",
+      "level": 3,
+      "parent_code": "5.2",
+      "module_code": "5",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.2.1.1",
+      "name": "碳循环与温室效应原理",
+      "level": 4,
+      "parent_code": "5.2.1",
+      "module_code": "5",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.2.1.2",
+      "name": "碳排放对环境的影响",
+      "level": 4,
+      "parent_code": "5.2.1",
+      "module_code": "5",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.2.1.3",
+      "name": "碳减排国际合作的必要性与途径",
+      "level": 4,
+      "parent_code": "5.2.1",
+      "module_code": "5",
+      "description": "碳达峰、碳中和",
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.2.2",
+      "name": "自然保护区与生态安全",
+      "level": 3,
+      "parent_code": "5.2",
+      "module_code": "5",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.2.2.1",
+      "name": "自然保护区的功能与意义",
+      "level": 4,
+      "parent_code": "5.2.2",
+      "module_code": "5",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.2.2.2",
+      "name": "生物多样性保护",
+      "level": 4,
+      "parent_code": "5.2.2",
+      "module_code": "5",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.2.3",
+      "name": "污染物的跨境转移",
+      "level": 3,
+      "parent_code": "5.2",
+      "module_code": "5",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.2.3.1",
+      "name": "污染物跨境转移的途径与方式",
+      "level": 4,
+      "parent_code": "5.2.3",
+      "module_code": "5",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.2.3.2",
+      "name": "对环境安全的影响与应对",
+      "level": 4,
+      "parent_code": "5.2.3",
+      "module_code": "5",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.3",
+      "name": "国家安全与政策",
+      "level": 2,
+      "parent_code": "5",
+      "module_code": "5",
+      "description": null,
+      "sort": 3,
+      "is_taggable": 0
+    },
+    {
+      "node_code": "5.3.1",
+      "name": "环境保护政策与国家安全",
+      "level": 3,
+      "parent_code": "5.3",
+      "module_code": "5",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.3.1.1",
+      "name": "环境保护政策、措施与国家安全的关系",
+      "level": 4,
+      "parent_code": "5.3.1",
+      "module_code": "5",
+      "description": null,
+      "sort": 1,
+      "is_taggable": 1
+    },
+    {
+      "node_code": "5.3.1.2",
+      "name": "“绿水青山就是金山银山”理念",
+      "level": 4,
+      "parent_code": "5.3.1",
+      "module_code": "5",
+      "description": null,
+      "sort": 2,
+      "is_taggable": 1
+    }
+  ]
+}

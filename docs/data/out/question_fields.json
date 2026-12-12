@@ -1,0 +1,2407 @@
+{
+  "fields": {
+    "2014_1": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "玻利维亚",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_2": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "玻利维亚",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_3": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_4": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "北半球",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_5": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "北半球",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_6": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "华北",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_7": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "华北",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_8": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": "景观照片",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_9": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_10": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_11": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "等值线",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_36_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "海河流域",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_36_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "海河流域",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_36_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "海河流域",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_36_4": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "京津冀",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_40_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "长江流域",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2014_41_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "英国",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_1": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "陕西太白山",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_2": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_3": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_4": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "华北",
+      "figure_type": "剖面",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_5": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_6": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_7": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_8": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_9": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "南太平洋",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_10": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "南太平洋",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_11": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "框图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_36_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_36_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "北京延怀",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_36_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "河北崇礼",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_36_4": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "河北张家口",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_40_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "新疆",
+      "figure_type": "框图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2015_41_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "美国西雅图",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_1": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_2": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_3": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_4": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "海洋",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_5": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "景观照片",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_6": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_7": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_8": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_9": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "芬兰",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_10": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "芬兰",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_11": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_36_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "河南",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_36_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "大别山区",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_36_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "大别山区",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_36_4": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "大别山区",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_40_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "江西海昏侯",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2016_41_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "法国",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_1": {
+      "ability_level": "识记",
+      "difficulty_manual": "易",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_2": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "西北太平洋",
+      "figure_type": "框图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_3": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_4": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "东部季风区",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_5": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_6": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "框图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_7": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "蒙古",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_8": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "喜马拉雅山脉",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_9": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_10": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "107国道",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_11": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "黄河流域",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_36_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "匈牙利",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_36_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "匈牙利",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_36_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "匈牙利",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_36_4": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "匈牙利",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_40_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2017_41_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "马拉维",
+      "figure_type": "统计图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_1": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "成都",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_2": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "川藏",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_3": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "川藏铁路",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_4": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "剖面",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_5": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_6": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "北半球",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_7": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "北半球",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_8": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_9": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "框图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_10": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "框图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_11": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_36_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "多米尼加",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_36_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "多米尼加",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_36_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "多米尼加",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_36_4": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "多米尼加",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_40_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "意大利",
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2018_41_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "广西",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2019_1": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": "某中学制作主题为“点亮中国”的宫灯",
+      "rubric": null
+    },
+    "2019_2": {
+      "ability_level": "识记",
+      "difficulty_manual": "易",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "某中学制作主题为“点亮中国”的宫灯",
+      "rubric": null
+    },
+    "2019_3": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "河南平顶山",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2019_4": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "长江流域",
+      "figure_type": "区域图",
+      "scene_theme": "读图 3，回答第 4、5 题",
+      "rubric": null
+    },
+    "2019_5": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "长江流域",
+      "figure_type": null,
+      "scene_theme": "读图 3，回答第 4、5 题",
+      "rubric": null
+    },
+    "2019_6": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2019_7": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "亚洲",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2019_8": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2019_9": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "广西→新疆",
+      "figure_type": null,
+      "scene_theme": "2019 年 1 月 31 日《人民日报》以“4",
+      "rubric": null
+    },
+    "2019_10": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "广西",
+      "figure_type": null,
+      "scene_theme": "2019 年 1 月 31 日《人民日报》以“4",
+      "rubric": null
+    },
+    "2019_11": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "长江流域",
+      "figure_type": "等值线",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2019_36_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "东南亚",
+      "figure_type": "区域图",
+      "scene_theme": "琅勃拉邦自然风光优美、地域文化独特，游客多选择在",
+      "rubric": null
+    },
+    "2019_36_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "东南亚",
+      "figure_type": null,
+      "scene_theme": "琅勃拉邦自然风光优美、地域文化独特，游客多选择在",
+      "rubric": null
+    },
+    "2019_36_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "老挝",
+      "figure_type": null,
+      "scene_theme": "琅勃拉邦自然风光优美、地域文化独特，游客多选择在",
+      "rubric": null
+    },
+    "2019_36_4": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "老挝",
+      "figure_type": null,
+      "scene_theme": "琅勃拉邦自然风光优美、地域文化独特，游客多选择在",
+      "rubric": null
+    },
+    "2019_40_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "德国",
+      "figure_type": "区域图",
+      "scene_theme": "古往今来，社会关怀是一个重大议题",
+      "rubric": null
+    },
+    "2019_41_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "辽宁",
+      "figure_type": null,
+      "scene_theme": "长城脚下，妫水河畔，2019 年世界园艺博览会在",
+      "rubric": null
+    },
+    "2020_1": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": "粮画是中国传统农业文化的艺术表现形式之一",
+      "rubric": null
+    },
+    "2020_2": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "粮画是中国传统农业文化的艺术表现形式之一",
+      "rubric": null
+    },
+    "2020_3": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "剖面",
+      "scene_theme": "某同学参加化石保护性发掘的实践活动",
+      "rubric": null
+    },
+    "2020_4": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "某同学参加化石保护性发掘的实践活动",
+      "rubric": null
+    },
+    "2020_5": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": "区域图",
+      "scene_theme": "图 3 为我国某地立秋至处暑期间天气晴好条件下辐",
+      "rubric": null
+    },
+    "2020_6": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "图 3 为我国某地立秋至处暑期间天气晴好条件下辐",
+      "rubric": null
+    },
+    "2020_7": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2020_8": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "亚洲",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2020_9": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2020_10": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2020_11": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "银西高铁（银川—西安北）途经陕甘宁三省区",
+      "rubric": null
+    },
+    "2020_12": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "银西高铁（银川—西安北）途经陕甘宁三省区",
+      "rubric": null
+    },
+    "2020_13": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "乌干达",
+      "figure_type": "区域图",
+      "scene_theme": "2019 年 6 月 22 日，世界园艺博览会举",
+      "rubric": null
+    },
+    "2020_14": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "乌干达",
+      "figure_type": null,
+      "scene_theme": "2019 年 6 月 22 日，世界园艺博览会举",
+      "rubric": null
+    },
+    "2020_15": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2020_16_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "重庆",
+      "figure_type": "区域图",
+      "scene_theme": "某校中学生赴长江上游支流大宁河（重庆段）进行野外",
+      "rubric": null
+    },
+    "2020_16_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "重庆",
+      "figure_type": null,
+      "scene_theme": "某校中学生赴长江上游支流大宁河（重庆段）进行野外",
+      "rubric": null
+    },
+    "2020_16_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "重庆",
+      "figure_type": null,
+      "scene_theme": "某校中学生赴长江上游支流大宁河（重庆段）进行野外",
+      "rubric": null
+    },
+    "2020_17_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "孟加拉国",
+      "figure_type": "区域图",
+      "scene_theme": "2020 年 7 月 1 日起，我国对孟加拉国的",
+      "rubric": null
+    },
+    "2020_17_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "孟加拉国",
+      "figure_type": null,
+      "scene_theme": "2020 年 7 月 1 日起，我国对孟加拉国的",
+      "rubric": null
+    },
+    "2020_17_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "孟加拉国",
+      "figure_type": "区域图",
+      "scene_theme": "2020 年 7 月 1 日起，我国对孟加拉国的",
+      "rubric": null
+    },
+    "2020_18_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "黄河流域",
+      "figure_type": "区域图",
+      "scene_theme": "读图 11，回答下列问题",
+      "rubric": null
+    },
+    "2020_18_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "黄河三角洲",
+      "figure_type": null,
+      "scene_theme": "读图 11，回答下列问题",
+      "rubric": null
+    },
+    "2020_19_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": "区域图",
+      "scene_theme": "2020 年 5 月，北京经济技术开发区发布《高",
+      "rubric": null
+    },
+    "2020_19_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": null,
+      "scene_theme": "2020 年 5 月，北京经济技术开发区发布《高",
+      "rubric": null
+    },
+    "2020_19_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": null,
+      "scene_theme": "2020 年 5 月，北京经济技术开发区发布《高",
+      "rubric": null
+    },
+    "2020_20_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "景观照片",
+      "scene_theme": "奥地利某村在 18 世纪 60 年代约有 200",
+      "rubric": null
+    },
+    "2020_20_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "奥地利某村在 18 世纪 60 年代约有 200",
+      "rubric": null
+    },
+    "2020_20_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": "奥地利某村在 18 世纪 60 年代约有 200",
+      "rubric": null
+    },
+    "2021_1": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "框图",
+      "scene_theme": "我国某镇利用当地主产的粮食制作粮画，打造粮画小镇",
+      "rubric": null
+    },
+    "2021_2": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "我国某镇利用当地主产的粮食制作粮画，打造粮画小镇",
+      "rubric": null
+    },
+    "2021_3": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "东南丘陵",
+      "figure_type": "区域图",
+      "scene_theme": "图 2 示意北纬 27° 附近部分地点某年的平均",
+      "rubric": null
+    },
+    "2021_4": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "图 2 示意北纬 27° 附近部分地点某年的平均",
+      "rubric": null
+    },
+    "2021_5": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": "读图 3，回答第 5、6 题",
+      "rubric": null
+    },
+    "2021_6": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "读图 3，回答第 5、6 题",
+      "rubric": null
+    },
+    "2021_7": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "暖温带山地",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2021_8": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "M县绿洲",
+      "figure_type": "区域图",
+      "scene_theme": "M 县在制定县域内精准扶贫方案时，规划将某个村实",
+      "rubric": null
+    },
+    "2021_9": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "M县绿洲",
+      "figure_type": null,
+      "scene_theme": "M 县在制定县域内精准扶贫方案时，规划将某个村实",
+      "rubric": null
+    },
+    "2021_10": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "亚洲",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2021_11": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2021_12": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "浙江",
+      "figure_type": "区域图",
+      "scene_theme": "舟山群岛位于浙江省北部海域，主要地貌为山地丘陵",
+      "rubric": null
+    },
+    "2021_13": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "浙江",
+      "figure_type": null,
+      "scene_theme": "舟山群岛位于浙江省北部海域，主要地貌为山地丘陵",
+      "rubric": null
+    },
+    "2021_14": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "喀麦隆",
+      "figure_type": "区域图",
+      "scene_theme": "读图 9，回答第 14、15 题",
+      "rubric": null
+    },
+    "2021_15": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "喀麦隆",
+      "figure_type": null,
+      "scene_theme": "读图 9，回答第 14、15 题",
+      "rubric": null
+    },
+    "2021_16_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "甘肃天水",
+      "figure_type": "区域图",
+      "scene_theme": "调查发现，天水市自 2000 年以来调整种植结构",
+      "rubric": null
+    },
+    "2021_16_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "甘肃天水",
+      "figure_type": null,
+      "scene_theme": "调查发现，天水市自 2000 年以来调整种植结构",
+      "rubric": null
+    },
+    "2021_16_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "甘肃天水",
+      "figure_type": null,
+      "scene_theme": "调查发现，天水市自 2000 年以来调整种植结构",
+      "rubric": null
+    },
+    "2021_17_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "斯洛文尼亚",
+      "figure_type": "区域图",
+      "scene_theme": "斯洛文尼亚“干草架”（图 12）用于风干、存放牧",
+      "rubric": null
+    },
+    "2021_17_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "斯洛文尼亚",
+      "figure_type": null,
+      "scene_theme": "斯洛文尼亚“干草架”（图 12）用于风干、存放牧",
+      "rubric": null
+    },
+    "2021_17_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "斯洛文尼亚",
+      "figure_type": "景观照片",
+      "scene_theme": "斯洛文尼亚“干草架”（图 12）用于风干、存放牧",
+      "rubric": null
+    },
+    "2021_18_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "蒙古",
+      "figure_type": "区域图",
+      "scene_theme": "蒙古国面积 156.65 万平方千米，2020 ",
+      "rubric": null
+    },
+    "2021_18_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "蒙古",
+      "figure_type": null,
+      "scene_theme": "蒙古国面积 156.65 万平方千米，2020 ",
+      "rubric": null
+    },
+    "2021_19_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": "区域图",
+      "scene_theme": "北京动物园南侧的西外南路交通便利，两侧曾是大型服",
+      "rubric": null
+    },
+    "2021_19_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": null,
+      "scene_theme": "北京动物园南侧的西外南路交通便利，两侧曾是大型服",
+      "rubric": null
+    },
+    "2021_20_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "云南洱海",
+      "figure_type": "区域图",
+      "scene_theme": "2018 年，在洱海湖滨地带实施生态修复与湿地工",
+      "rubric": null
+    },
+    "2021_20_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "云南洱海",
+      "figure_type": null,
+      "scene_theme": "2018 年，在洱海湖滨地带实施生态修复与湿地工",
+      "rubric": null
+    },
+    "2021_20_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "云南洱海",
+      "figure_type": null,
+      "scene_theme": "2018 年，在洱海湖滨地带实施生态修复与湿地工",
+      "rubric": null
+    },
+    "2022_1": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "祁连山",
+      "figure_type": "区域图",
+      "scene_theme": "粮食安则天下安",
+      "rubric": null
+    },
+    "2022_2": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "祁连山",
+      "figure_type": null,
+      "scene_theme": "粮食安则天下安",
+      "rubric": null
+    },
+    "2022_3": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "粮食安则天下安",
+      "rubric": null
+    },
+    "2022_4": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2022_5": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "剖面",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2022_6": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "太平洋",
+      "figure_type": "区域图",
+      "scene_theme": "中国某科考船赴西北太平洋进行深海科学与资源考察",
+      "rubric": null
+    },
+    "2022_7": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "太平洋",
+      "figure_type": null,
+      "scene_theme": "中国某科考船赴西北太平洋进行深海科学与资源考察",
+      "rubric": null
+    },
+    "2022_8": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "山东",
+      "figure_type": "区域图",
+      "scene_theme": "图 5 为我国山东丘陵某地土地利用示意图",
+      "rubric": null
+    },
+    "2022_9": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "山东",
+      "figure_type": null,
+      "scene_theme": "图 5 为我国山东丘陵某地土地利用示意图",
+      "rubric": null
+    },
+    "2022_10": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "江苏",
+      "figure_type": "区域图",
+      "scene_theme": "江苏省东台市近海分布着由泥沙沉积形成的沙洲",
+      "rubric": null
+    },
+    "2022_11": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "江苏",
+      "figure_type": null,
+      "scene_theme": "江苏省东台市近海分布着由泥沙沉积形成的沙洲",
+      "rubric": null
+    },
+    "2022_12": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": "图 7 是某陶瓷企业集团的新产品开发历程及区位变",
+      "rubric": null
+    },
+    "2022_13": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "图 7 是某陶瓷企业集团的新产品开发历程及区位变",
+      "rubric": null
+    },
+    "2022_14": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "苏里南",
+      "figure_type": "区域图",
+      "scene_theme": "苏里南人口约 60 万，人口构成中有来自中国广东",
+      "rubric": null
+    },
+    "2022_15": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "苏里南",
+      "figure_type": null,
+      "scene_theme": "苏里南人口约 60 万，人口构成中有来自中国广东",
+      "rubric": null
+    },
+    "2022_16_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "京津冀",
+      "figure_type": "框图",
+      "scene_theme": "在流域协作开发过程中，京津冀十分重视水资源保护",
+      "rubric": null
+    },
+    "2022_16_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "京津冀",
+      "figure_type": null,
+      "scene_theme": "在流域协作开发过程中，京津冀十分重视水资源保护",
+      "rubric": null
+    },
+    "2022_16_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "京津冀",
+      "figure_type": null,
+      "scene_theme": "在流域协作开发过程中，京津冀十分重视水资源保护",
+      "rubric": null
+    },
+    "2022_17_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "毛里求斯",
+      "figure_type": "区域图",
+      "scene_theme": "毛里求斯岛地处印度洋西南部，易受热带气旋影响",
+      "rubric": null
+    },
+    "2022_17_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "毛里求斯",
+      "figure_type": null,
+      "scene_theme": "毛里求斯岛地处印度洋西南部，易受热带气旋影响",
+      "rubric": null
+    },
+    "2022_18_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "黄河流域",
+      "figure_type": "区域图",
+      "scene_theme": "黄河源园区所在的玛多县面积 2.53 万平方千米",
+      "rubric": null
+    },
+    "2022_18_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "黄河流域",
+      "figure_type": null,
+      "scene_theme": "黄河源园区所在的玛多县面积 2.53 万平方千米",
+      "rubric": null
+    },
+    "2022_18_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "黄河流域",
+      "figure_type": null,
+      "scene_theme": "黄河源园区所在的玛多县面积 2.53 万平方千米",
+      "rubric": null
+    },
+    "2022_19_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "美国",
+      "figure_type": "框图",
+      "scene_theme": "美国塔科马市（47°17′N，122°28′W）",
+      "rubric": null
+    },
+    "2022_19_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "美国",
+      "figure_type": null,
+      "scene_theme": "美国塔科马市（47°17′N，122°28′W）",
+      "rubric": null
+    },
+    "2022_19_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "美国",
+      "figure_type": null,
+      "scene_theme": "美国塔科马市（47°17′N，122°28′W）",
+      "rubric": null
+    },
+    "2022_20": {
+      "ability_level": "评价",
+      "difficulty_manual": "难",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": "区域图",
+      "scene_theme": "某中学开展主题为“北京奥运遗产”的调研，同学们搜",
+      "rubric": "水平4：视角丰富，实例恰当，逻辑严谨，条理清晰；水平3：视角较丰富，实例恰当；水平2：视角单一，缺乏逻辑；水平1：无视角，无实例。"
+    },
+    "2023_1": {
+      "ability_level": "识记",
+      "difficulty_manual": "易",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": "某校开展“时空智能，因融至慧”跨学科主题学习系列",
+      "rubric": null
+    },
+    "2023_2": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "某校开展“时空智能，因融至慧”跨学科主题学习系列",
+      "rubric": null
+    },
+    "2023_3": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "景观照片",
+      "scene_theme": "数据中心建设应考虑低碳、安全、清洁、水源等多种因",
+      "rubric": null
+    },
+    "2023_4": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "数据中心建设应考虑低碳、安全、清洁、水源等多种因",
+      "rubric": null
+    },
+    "2023_5": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "太平洋",
+      "figure_type": "区域图",
+      "scene_theme": "暴雨引发的洪水携带泥沙进入湖泊后，沉积形成砂质纹",
+      "rubric": null
+    },
+    "2023_6": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "暴雨引发的洪水携带泥沙进入湖泊后，沉积形成砂质纹",
+      "rubric": null
+    },
+    "2023_7": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2023_8": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "亚洲",
+      "figure_type": "区域图",
+      "scene_theme": "图 5 为亚洲局部地区海平面气压分布图（图中为北",
+      "rubric": null
+    },
+    "2023_9": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "亚洲",
+      "figure_type": null,
+      "scene_theme": "图 5 为亚洲局部地区海平面气压分布图（图中为北",
+      "rubric": null
+    },
+    "2023_10": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "框图",
+      "scene_theme": "近年来，位于粤港澳大湾区的某产业园，面向轻型化、",
+      "rubric": null
+    },
+    "2023_11": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "近年来，位于粤港澳大湾区的某产业园，面向轻型化、",
+      "rubric": null
+    },
+    "2023_12": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": null,
+      "figure_type": "统计图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2023_13": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "海南",
+      "figure_type": "区域图",
+      "scene_theme": "图 8 为青海省海南藏族自治州图",
+      "rubric": null
+    },
+    "2023_14": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "海南",
+      "figure_type": null,
+      "scene_theme": "图 8 为青海省海南藏族自治州图",
+      "rubric": null
+    },
+    "2023_15": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "海南",
+      "figure_type": null,
+      "scene_theme": "图 8 为青海省海南藏族自治州图",
+      "rubric": null
+    },
+    "2023_16_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "北京蛇鱼川",
+      "figure_type": "区域图",
+      "scene_theme": "以“清水下山、净水入库”为目标，当地对蛇鱼川流域",
+      "rubric": null
+    },
+    "2023_16_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "北京蛇鱼川",
+      "figure_type": null,
+      "scene_theme": "以“清水下山、净水入库”为目标，当地对蛇鱼川流域",
+      "rubric": null
+    },
+    "2023_16_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "北京蛇鱼川",
+      "figure_type": null,
+      "scene_theme": "以“清水下山、净水入库”为目标，当地对蛇鱼川流域",
+      "rubric": null
+    },
+    "2023_17_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "巴哈马",
+      "figure_type": "剖面",
+      "scene_theme": "巴哈马农业发展缓慢",
+      "rubric": null
+    },
+    "2023_17_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "巴哈马",
+      "figure_type": null,
+      "scene_theme": "巴哈马农业发展缓慢",
+      "rubric": null
+    },
+    "2023_17_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "巴哈马",
+      "figure_type": null,
+      "scene_theme": "巴哈马农业发展缓慢",
+      "rubric": null
+    },
+    "2023_18_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "南极半岛",
+      "figure_type": "区域图",
+      "scene_theme": "含碳物质不完全燃烧时产生黑碳",
+      "rubric": null
+    },
+    "2023_18_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "南极半岛",
+      "figure_type": null,
+      "scene_theme": "含碳物质不完全燃烧时产生黑碳",
+      "rubric": null
+    },
+    "2023_19_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "大西洋",
+      "figure_type": "景观照片",
+      "scene_theme": "20 世纪 90 年代，萨尔夫妇开始经营农庄",
+      "rubric": null
+    },
+    "2023_19_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "大西洋",
+      "figure_type": null,
+      "scene_theme": "20 世纪 90 年代，萨尔夫妇开始经营农庄",
+      "rubric": null
+    },
+    "2023_19_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "大西洋",
+      "figure_type": null,
+      "scene_theme": "20 世纪 90 年代，萨尔夫妇开始经营农庄",
+      "rubric": null
+    },
+    "2023_20": {
+      "ability_level": "评价",
+      "difficulty_manual": "难",
+      "region_scope": "中国",
+      "region_name": "杭州",
+      "figure_type": "区域图",
+      "scene_theme": "小微绿地是斑块状散布在城市内部的开放空间",
+      "rubric": "水平4：视角丰富，实例恰当，逻辑严谨，条理清晰；水平3：视角较丰富，实例恰当；水平2：视角单一，缺乏逻辑；水平1：无视角，无实例。"
+    },
+    "2024_1": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": "景观照片",
+      "scene_theme": "某中学以本地红花生长与应用为主题，开展跨学科学习",
+      "rubric": null
+    },
+    "2024_2": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": null,
+      "scene_theme": "某中学以本地红花生长与应用为主题，开展跨学科学习",
+      "rubric": null
+    },
+    "2024_3": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": null,
+      "scene_theme": "某中学以本地红花生长与应用为主题，开展跨学科学习",
+      "rubric": null
+    },
+    "2024_4": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "河北",
+      "figure_type": "区域图",
+      "scene_theme": "如图为河北平原局部地区示意图",
+      "rubric": null
+    },
+    "2024_5": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "河北",
+      "figure_type": null,
+      "scene_theme": "如图为河北平原局部地区示意图",
+      "rubric": null
+    },
+    "2024_6": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "成都",
+      "figure_type": "区域图",
+      "scene_theme": "2024 年成都世界园艺博览会于 4 月 26 ",
+      "rubric": null
+    },
+    "2024_7": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "成都",
+      "figure_type": null,
+      "scene_theme": "2024 年成都世界园艺博览会于 4 月 26 ",
+      "rubric": null
+    },
+    "2024_8": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "成都",
+      "figure_type": null,
+      "scene_theme": "2024 年成都世界园艺博览会于 4 月 26 ",
+      "rubric": null
+    },
+    "2024_9": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "剖面",
+      "scene_theme": "如图为某地野外地质剖面素描示意图",
+      "rubric": null
+    },
+    "2024_10": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "如图为某地野外地质剖面素描示意图",
+      "rubric": null
+    },
+    "2024_11": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "安徽",
+      "figure_type": "框图",
+      "scene_theme": "图 5(a) 为安徽省南部地形简图，图 5(b)",
+      "rubric": null
+    },
+    "2024_12": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "安徽",
+      "figure_type": null,
+      "scene_theme": "图 5(a) 为安徽省南部地形简图，图 5(b)",
+      "rubric": null
+    },
+    "2024_13": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "墨西哥尤卡坦半岛",
+      "figure_type": "区域图",
+      "scene_theme": "如图示意下加利福尼亚半岛和尤卡坦半岛的位置",
+      "rubric": null
+    },
+    "2024_14": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "墨西哥尤卡坦半岛",
+      "figure_type": null,
+      "scene_theme": "如图示意下加利福尼亚半岛和尤卡坦半岛的位置",
+      "rubric": null
+    },
+    "2024_15": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "墨西哥蒂华纳",
+      "figure_type": null,
+      "scene_theme": "如图示意下加利福尼亚半岛和尤卡坦半岛的位置",
+      "rubric": null
+    },
+    "2024_16_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "河北滹沱河",
+      "figure_type": "区域图",
+      "scene_theme": "小组到五台山开展垂直地带性调查，观测到海拔 12",
+      "rubric": null
+    },
+    "2024_16_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "河北滹沱河",
+      "figure_type": null,
+      "scene_theme": "小组到五台山开展垂直地带性调查，观测到海拔 12",
+      "rubric": null
+    },
+    "2024_16_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "河北滹沱河",
+      "figure_type": null,
+      "scene_theme": "小组到五台山开展垂直地带性调查，观测到海拔 12",
+      "rubric": null
+    },
+    "2024_17_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "哈萨克斯坦",
+      "figure_type": "区域图",
+      "scene_theme": "哈萨克斯坦是“一带一路”共建国家，有多条公路过境",
+      "rubric": null
+    },
+    "2024_17_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "哈萨克斯坦",
+      "figure_type": null,
+      "scene_theme": "哈萨克斯坦是“一带一路”共建国家，有多条公路过境",
+      "rubric": null
+    },
+    "2024_18_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "俄罗斯",
+      "figure_type": "景观照片",
+      "scene_theme": "该地多年冻土层含丰富的有机质",
+      "rubric": null
+    },
+    "2024_18_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "俄罗斯",
+      "figure_type": null,
+      "scene_theme": "该地多年冻土层含丰富的有机质",
+      "rubric": null
+    },
+    "2024_18_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "俄罗斯",
+      "figure_type": null,
+      "scene_theme": "该地多年冻土层含丰富的有机质",
+      "rubric": null
+    },
+    "2024_19_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "杭州余杭",
+      "figure_type": null,
+      "scene_theme": "秀美和好友在大学毕业后，回乡经营一家竹制品专卖店",
+      "rubric": null
+    },
+    "2024_19_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "杭州余杭",
+      "figure_type": null,
+      "scene_theme": "秀美和好友在大学毕业后，回乡经营一家竹制品专卖店",
+      "rubric": null
+    },
+    "2024_19_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "杭州余杭",
+      "figure_type": null,
+      "scene_theme": "秀美和好友在大学毕业后，回乡经营一家竹制品专卖店",
+      "rubric": null
+    },
+    "2024_20": {
+      "ability_level": "评价",
+      "difficulty_manual": "难",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": "区域图",
+      "scene_theme": "北京市某中学学生前往市内的全国铁路客运枢纽及国际",
+      "rubric": "水平4：视角丰富，实例恰当，逻辑严谨，条理清晰；水平3：视角较丰富，实例恰当；水平2：视角单一，缺乏逻辑；水平1：无视角，无实例。"
+    },
+    "2025_1": {
+      "ability_level": "识记",
+      "difficulty_manual": "易",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": "中医药是中华文明瑰宝",
+      "rubric": null
+    },
+    "2025_2": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "中医药是中华文明瑰宝",
+      "rubric": null
+    },
+    "2025_3": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "中医药是中华文明瑰宝",
+      "rubric": null
+    },
+    "2025_4": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": null,
+      "scene_theme": "2025 年 4 月开始，北京引入新疆阿勒泰（4",
+      "rubric": null
+    },
+    "2025_5": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "北京本地",
+      "region_name": "北京",
+      "figure_type": null,
+      "scene_theme": "2025 年 4 月开始，北京引入新疆阿勒泰（4",
+      "rubric": null
+    },
+    "2025_6": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "景观照片",
+      "scene_theme": "图 2 为某村景观示意图",
+      "rubric": null
+    },
+    "2025_7": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "图 2 为某村景观示意图",
+      "rubric": null
+    },
+    "2025_8": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "亚洲",
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2025_9": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "剖面",
+      "scene_theme": "图 4 为某古生代和中生代地层的地质剖面示意图",
+      "rubric": null
+    },
+    "2025_10": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": null,
+      "scene_theme": "图 4 为某古生代和中生代地层的地质剖面示意图",
+      "rubric": null
+    },
+    "2025_11": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "瑞典",
+      "figure_type": "区域图",
+      "scene_theme": "每年 4 月中旬至 5 月初，瑞典的驼鹿开始从森",
+      "rubric": null
+    },
+    "2025_12": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "瑞典",
+      "figure_type": null,
+      "scene_theme": "每年 4 月中旬至 5 月初，瑞典的驼鹿开始从森",
+      "rubric": null
+    },
+    "2025_13": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "长江流域",
+      "figure_type": "区域图",
+      "scene_theme": "2024 年 9 月《长江经济带—长江流域国土空",
+      "rubric": null
+    },
+    "2025_14": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "长江流域",
+      "figure_type": null,
+      "scene_theme": "2024 年 9 月《长江经济带—长江流域国土空",
+      "rubric": null
+    },
+    "2025_15": {
+      "ability_level": "理解",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": null,
+      "figure_type": "区域图",
+      "scene_theme": null,
+      "rubric": null
+    },
+    "2025_16_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "北京易水流域",
+      "figure_type": "区域图",
+      "scene_theme": "同学们来到安格庄水库管理站，探究水库灌溉功能，设",
+      "rubric": null
+    },
+    "2025_16_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "北京易水流域",
+      "figure_type": null,
+      "scene_theme": "同学们来到安格庄水库管理站，探究水库灌溉功能，设",
+      "rubric": null
+    },
+    "2025_16_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "北京易水流域",
+      "figure_type": null,
+      "scene_theme": "同学们来到安格庄水库管理站，探究水库灌溉功能，设",
+      "rubric": null
+    },
+    "2025_17_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "哥斯达黎加",
+      "figure_type": "区域图",
+      "scene_theme": "近年来，哥斯达黎加利用自身优势，积极发展水产品加",
+      "rubric": null
+    },
+    "2025_17_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "哥斯达黎加",
+      "figure_type": null,
+      "scene_theme": "近年来，哥斯达黎加利用自身优势，积极发展水产品加",
+      "rubric": null
+    },
+    "2025_18_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "山东",
+      "figure_type": "区域图",
+      "scene_theme": "雪峰山以西地区传统民居体现了多民族特色",
+      "rubric": null
+    },
+    "2025_18_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "湖南雪峰山",
+      "figure_type": null,
+      "scene_theme": "雪峰山以西地区传统民居体现了多民族特色",
+      "rubric": null
+    },
+    "2025_18_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "湖南雪峰山",
+      "figure_type": null,
+      "scene_theme": "雪峰山以西地区传统民居体现了多民族特色",
+      "rubric": null
+    },
+    "2025_19_1": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "世界",
+      "region_name": "东南亚",
+      "figure_type": "框图",
+      "scene_theme": "为拓展对外贸易，小华参加 2025 年广交会，在",
+      "rubric": null
+    },
+    "2025_19_2": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "广州",
+      "figure_type": null,
+      "scene_theme": "为拓展对外贸易，小华参加 2025 年广交会，在",
+      "rubric": null
+    },
+    "2025_19_3": {
+      "ability_level": "应用",
+      "difficulty_manual": "中",
+      "region_scope": "中国",
+      "region_name": "广州",
+      "figure_type": null,
+      "scene_theme": "为拓展对外贸易，小华参加 2025 年广交会，在",
+      "rubric": null
+    },
+    "2025_20": {
+      "ability_level": "评价",
+      "difficulty_manual": "难",
+      "region_scope": "中国",
+      "region_name": "浙江",
+      "figure_type": "区域图",
+      "scene_theme": "某集团校倡导数智赋能学习，开展主题为“探秘家乡作",
+      "rubric": "水平4：视角丰富，实例恰当，逻辑严谨，条理清晰；水平3：视角较丰富，实例恰当；水平2：视角单一，缺乏逻辑；水平1：无视角，无实例。"
+    }
+  }
+}

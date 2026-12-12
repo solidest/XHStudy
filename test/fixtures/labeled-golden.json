@@ -1,0 +1,6 @@
+{
+  "$comment": "黄金标注集：stats.ts / recommend.ts 的统计算法快照比对基准（技术栈 §4.4）。M1 数据入库后填充真实标注样例；M0 为空占位。字段与 NodeQuestionYearFact 对齐。",
+  "version": "0.0.0",
+  "kb_version": null,
+  "facts": []
+}
