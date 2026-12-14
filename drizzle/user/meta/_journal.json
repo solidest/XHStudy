@@ -8,6 +8,20 @@
       "when": 1797064988136,
       "tag": "0000_fat_starfox",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797210700560,
+      "tag": "0001_parallel_makkari",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797233271933,
+      "tag": "0002_bright_magma",
+      "breakpoints": true
     }
   ]
 }

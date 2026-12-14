@@ -20,8 +20,9 @@ async function submit() {
     await fetch()
     await navigateTo('/')
   } catch (e: unknown) {
-    const data = (e as { data?: { error?: { message?: string } } })?.data
-    error.value = data?.error?.message ?? '登录失败'
+    // h3 错误响应体：{ statusCode, statusMessage, data: { error: { code, message } } }
+    const body = (e as { data?: { data?: { error?: { message?: string } }; error?: { message?: string }; statusMessage?: string } })?.data
+    error.value = body?.data?.error?.message ?? body?.error?.message ?? body?.statusMessage ?? '登录失败'
   } finally {
     pending.value = false
   }
@@ -41,7 +42,7 @@ async function submit() {
           name="username"
           autocomplete="username"
           class="w-full rounded border px-3 py-2 text-sm"
-        />
+        >
       </div>
       <div class="space-y-1">
         <label for="password" class="text-sm text-muted-foreground">密码</label>
@@ -53,7 +54,7 @@ async function submit() {
           type="password"
           autocomplete="current-password"
           class="w-full rounded border px-3 py-2 text-sm"
-        />
+        >
       </div>
       <p v-if="error" data-testid="login-error" class="text-sm text-destructive">{{ error }}</p>
       <Button

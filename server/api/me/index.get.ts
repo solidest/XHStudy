@@ -4,10 +4,10 @@
 import { count, eq } from 'drizzle-orm'
 import { getUserDb } from '../../db/client'
 import { favorites, mistakes, answers } from '../../db/schema.user'
-import { requireUser } from '../../utils/auth'
+import { requirePersonal } from '../../utils/auth'
 
 export default defineEventHandler((event) => {
-  const user = requireUser(event)
+  const user = requirePersonal(event)
   const db = getUserDb()
 
   const favoriteCount = db.select({ n: count() }).from(favorites).where(eq(favorites.userId, user.id)).get()?.n ?? 0

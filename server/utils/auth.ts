@@ -10,6 +10,7 @@ import type { Permission, PermissionContext } from '#shared/permissions'
 import type { Role, SessionUser } from '#shared/types'
 import { raiseApiError } from './api-error'
 import { writeAudit } from './audit'
+import { getSetting } from '../services/settings'
 
 export interface AuthContext {
   user: SessionUser | null
@@ -50,6 +51,13 @@ export function requireUser(event: H3Event): SessionUser {
   return user
 }
 
+/** 要求登录 + personal:use 权限（个人数据端点统一入口：未登录 401，无权限 403） */
+export function requirePersonal(event: H3Event): SessionUser {
+  const user = requireUser(event)
+  requirePermission(event, 'personal:use')
+  return user
+}
+
 /** 要求权限，否则 403 并写 audit_log（越权拒绝） */
 export function requirePermission(event: H3Event, permission: Permission): void {
   if (!can(event, permission)) {
@@ -62,4 +70,15 @@ export function requirePermission(event: H3Event, permission: Permission): void 
     })
     raiseApiError(403, 'FORBIDDEN', `无权限访问（需要 ${permission}）`)
   }
+}
+
+/** 当前请求是否可查看答案/解析（游客由后台 guestCanViewAnswers 配置控制，默认可见） */
+export function allowAnswer(event: H3Event): boolean {
+  const config = useRuntimeConfig()
+  const configured = config.guestCanViewAnswers ?? true
+  const stored = getSetting('guestCanViewAnswers')
+  const guestCanView = stored != null ? stored === 'true' : configured
+  return currentRoles(event).some((role) =>
+    hasPermission(role, 'answer:view', { guestCanViewAnswers: guestCanView }),
+  )
 }

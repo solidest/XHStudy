@@ -144,6 +144,29 @@ export const questionTags = sqliteTable(
   ],
 )
 
+// ---- 打标建议（教师申报 → 内容管理员审核入库，验收 16）----
+export const tagSuggestions = sqliteTable(
+  'tag_suggestions',
+  {
+    id: integer('id').primaryKey({ autoIncrement: true }),
+    questionId: text('question_id').notNull(),
+    nodeCode: text('node_code').notNull(),
+    role: text('role', { enum: ['primary', 'secondary'] }).notNull(),
+    scope: text('scope', { enum: ['point', 'theme'] }),
+    kbVersion: text('kb_version').notNull(),
+    suggestedBy: text('suggested_by').notNull(),
+    status: text('status', { enum: ['pending', 'approved', 'rejected'] }).notNull().default('pending'),
+    reviewedBy: text('reviewed_by'),
+    reviewedAt: text('reviewed_at'),
+    createdAt: text('created_at'),
+  },
+  (t) => [
+    foreignKey({ columns: [t.questionId], foreignColumns: [questions.questionId], name: 'fk_ts_question' }),
+    foreignKey({ columns: [t.nodeCode], foreignColumns: [knowledgeNodes.nodeCode], name: 'fk_ts_node' }),
+    index('idx_ts_status').on(t.status),
+  ],
+)
+
 // ---- 题目 ↔ 考点 关联 ----
 export const questionPoints = sqliteTable(
   'question_points',
@@ -164,6 +187,14 @@ export const questionGroups = sqliteTable('question_groups', {
   year: integer('year'),
   material: text('material'), // 共用情境材料正文
   memberIds: text('member_ids'), // 成员题号 JSON 数组
+})
+
+// ---- 知识体系快照（整版替换前备份，回滚用）----
+export const knowledgeSnapshots = sqliteTable('knowledge_snapshots', {
+  id: integer('id').primaryKey({ autoIncrement: true }),
+  kbVersion: text('kb_version').notNull(),
+  snapshot: text('snapshot').notNull(), // 全量节点 JSON
+  createdAt: text('created_at'),
 })
 
 // ---- 教程内容 ----

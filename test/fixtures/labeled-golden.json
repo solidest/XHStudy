@@ -1,6 +1,31 @@
 {
-  "$comment": "黄金标注集：stats.ts / recommend.ts 的统计算法快照比对基准（技术栈 §4.4）。M1 数据入库后填充真实标注样例；M0 为空占位。字段与 NodeQuestionYearFact 对齐。",
-  "version": "0.0.0",
-  "kb_version": null,
-  "facts": []
+  "$comment": "黄金标注集：stats.ts aggregateFacts 口径快照比对基准（技术栈 §4.4 / M3 验收⑤）。fixture 为小型标注样例，facts 为期望事实表；改动聚合口径必须同步更新本文件。",
+  "kb_version": "V1.0",
+  "fixture": {
+    "primaryRows": [
+      { "questionId": "Q1", "year": 2024, "paperType": "等级考", "score": 3, "nodeCode": "1.1" },
+      { "questionId": "Q2", "year": 2024, "paperType": "等级考", "score": 3, "nodeCode": "1.2" },
+      { "questionId": "Q3", "year": 2024, "paperType": "等级考", "score": 4, "nodeCode": "1.3" },
+      { "questionId": "Q4", "year": 2023, "paperType": "等级考", "score": 3, "nodeCode": "2.1" }
+    ],
+    "allTags": [
+      { "questionId": "Q1", "nodeCode": "1.1" },
+      { "questionId": "Q2", "nodeCode": "1.2" },
+      { "questionId": "Q2", "nodeCode": "1.1" },
+      { "questionId": "Q3", "nodeCode": "1.3" },
+      { "questionId": "Q4", "nodeCode": "2.1" },
+      { "questionId": "Q4", "nodeCode": "2.2" }
+    ],
+    "groups": [
+      { "year": 2024, "memberIds": "[\"Q1\",\"Q2\"]" },
+      { "year": 2023, "memberIds": "[\"Q4\"]" }
+    ]
+  },
+  "facts": [
+    { "node_code": "1.1", "year": 2024, "primary_score": 3, "primary_count": 1, "coccur_set": ["1.2"] },
+    { "node_code": "1.2", "year": 2024, "primary_score": 3, "primary_count": 1, "coccur_set": ["1.1"] },
+    { "node_code": "1.3", "year": 2024, "primary_score": 4, "primary_count": 1, "coccur_set": [] },
+    { "node_code": "2.1", "year": 2023, "primary_score": 3, "primary_count": 1, "coccur_set": ["2.2"] },
+    { "node_code": "2.2", "year": 2023, "primary_score": 0, "primary_count": 0, "coccur_set": ["2.1"] }
+  ]
 }
