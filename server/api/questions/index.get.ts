@@ -1,7 +1,7 @@
 import { z } from 'zod'
 import { and, eq, gte, lte, gt, or, inArray, like, desc, asc, sql, count, exists } from 'drizzle-orm'
 import { getBankDb, getBankRaw } from '../../db/client'
-import { questions, questionTags, questionPoints, questionGroups, knowledgeNodes } from '../../db/schema.bank'
+import { questions, questionTags, questionPoints, questionGroups, knowledgeNodes, figures } from '../../db/schema.bank'
 import { raiseApiError } from '../../utils/api-error'
 import { allowAnswer } from '../../utils/auth'
 import { toMatchQuery } from '../../utils/fts'
@@ -156,11 +156,38 @@ export default defineEventHandler(async (event) => {
     }
   }
 
+  // 有效插图：自身 + 题组共享插图（图挂在组内首个成员上，全组共享）
+  const figureScopeIds = new Set<string>()
+  for (const qid of qids) {
+    const g = groupByQuestion.get(qid)
+    if (g) for (const m of g.memberIds) figureScopeIds.add(m)
+    else figureScopeIds.add(qid)
+  }
+  const figRows = figureScopeIds.size ? db.select().from(figures).where(inArray(figures.questionId, [...figureScopeIds])).all() : []
+  const figByQuestion = new Map<string, { figureId: string; path: string; caption: string | null; width: number | null; height: number | null }[]>()
+  for (const f of figRows) {
+    const g = groupByQuestion.get(f.questionId)
+    const targets = g ? g.memberIds : [f.questionId]
+    for (const t of targets) {
+      const arr = figByQuestion.get(t) ?? []
+      if (!arr.some((x) => x.figureId === f.figureId)) arr.push({ figureId: f.figureId, path: f.path, caption: f.caption, width: f.width, height: f.height })
+      figByQuestion.set(t, arr)
+    }
+  }
+
   const items = rows.map((r) => {
     const difficulty = r.difficultySystem != null
       ? { level: difficultyLevelFromSystem(r.difficultySystem), source: 'system', calcAt: r.difficultyCalcAt, system: r.difficultySystem }
       : { level: r.difficultyManual, source: 'manual', calcAt: null, system: null }
-    const item: Record<string, unknown> = { ...r, difficulty, tags: tagMap.get(r.questionId) ?? [], group: groupByQuestion.get(r.questionId) ?? null }
+    const group = groupByQuestion.get(r.questionId) ?? null
+    // 题组的图只挂在组级（material 旁展示一次），成员不在 item.figures 重复
+    const item: Record<string, unknown> = {
+      ...r,
+      difficulty,
+      tags: tagMap.get(r.questionId) ?? [],
+      group: group ? { ...group, figures: figByQuestion.get(group.memberIds[0] ?? r.questionId) ?? [] } : null,
+      figures: group ? [] : (figByQuestion.get(r.questionId) ?? []),
+    }
     if (!allow) {
       // 无 answer:view：不返回答案/解析/易错点（服务端安全边界，非前端折叠）
       item.answer = null

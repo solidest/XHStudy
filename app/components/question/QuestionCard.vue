@@ -17,8 +17,11 @@ const props = defineProps<{
     regionScope: string | null
   }
   tags?: { nodeCode: string; role: string }[]
+  figures?: { figureId: string; path: string; caption: string | null; width: number | null; height: number | null }[]
   highlight?: string
 }>()
+
+const figSrc = (path: string) => `/api/figures/${path.replace(/^storage\/figures\//, '')}`
 
 const showAnswer = ref(false)
 const showAnalysis = ref(false)
@@ -79,6 +82,17 @@ function h(text: string): string {
     <ul v-if="options.length" class="space-y-1 pl-4 text-sm">
       <li v-for="(opt, i) in options" :key="i" v-html="h(opt)" />
     </ul>
+
+    <div v-if="figures?.length" data-testid="qc-figures" class="flex flex-wrap gap-2">
+      <img
+        v-for="f in figures"
+        :key="f.figureId"
+        :src="figSrc(f.path)"
+        :alt="f.caption ?? ''"
+        loading="lazy"
+        class="max-h-32 max-w-full rounded border"
+      >
+    </div>
 
     <div v-if="tags?.length" class="flex flex-wrap gap-1">
       <span

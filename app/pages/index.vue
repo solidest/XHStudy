@@ -1,6 +1,13 @@
 <script setup lang="ts">
 definePageMeta({ name: 'search' })
 
+interface FigureItem {
+  figureId: string
+  path: string
+  caption: string | null
+  width: number | null
+  height: number | null
+}
 interface SearchItem {
   questionId: string
   year: number
@@ -18,7 +25,8 @@ interface SearchItem {
   figureType: string | null
   abilityLevel: string | null
   tags: { nodeCode: string; role: string }[]
-  group: { groupId: string; material: string | null; memberIds: string[] } | null
+  figures?: FigureItem[]
+  group: { groupId: string; material: string | null; memberIds: string[]; figures?: FigureItem[] } | null
 }
 
 const filters = reactive({
@@ -68,18 +76,18 @@ async function search() {
 
 const debouncedSearch = useDebounceFn(search, 300)
 
-// 题组聚合：同组题归为一张卡片，共用材料只显示一次
+// 题组聚合：同组题归为一张卡片，共用材料/插图只显示一次
 const groupedItems = computed(() => {
-  const result: ({ kind: 'group'; material: string; members: SearchItem[] } | { kind: 'single'; item: SearchItem })[] = []
+  const result: ({ kind: 'group'; material: string; figures: FigureItem[]; members: SearchItem[] } | { kind: 'single'; item: SearchItem })[] = []
   const groupIndex = new Map<string, number>()
   for (const item of data.value.items) {
     const g = item.group
     if (g && g.memberIds.length > 1) {
       if (groupIndex.has(g.groupId)) {
-        ;(result[groupIndex.get(g.groupId)!] as { kind: 'group'; material: string; members: SearchItem[] }).members.push(item)
+        ;(result[groupIndex.get(g.groupId)!] as { kind: 'group'; material: string; figures: FigureItem[]; members: SearchItem[] }).members.push(item)
       } else {
         groupIndex.set(g.groupId, result.length)
-        result.push({ kind: 'group', material: g.material ?? '', members: [item] })
+        result.push({ kind: 'group', material: g.material ?? '', figures: g.figures ?? [], members: [item] })
       }
     } else {
       result.push({ kind: 'single', item })
@@ -231,12 +239,14 @@ function resetFilters() {
             v-if="g.kind === 'group'"
             :material="(g as { material: string }).material"
             :members="(g as { members: SearchItem[] }).members"
+            :figures="(g as { figures: FigureItem[] }).figures"
             :highlight="filters.keyword"
           />
           <QuestionCard
             v-else
             :question="(g as { item: SearchItem }).item"
             :tags="(g as { item: SearchItem }).item.tags"
+            :figures="(g as { item: SearchItem }).item.figures"
             :highlight="filters.keyword"
           />
         </template>

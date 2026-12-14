@@ -7,6 +7,16 @@ test.describe('M2 检索与详情', () => {
     await expect(page.getByTestId('search-count')).toContainText('267')
   })
 
+  test('检索结果展示插图（单题 + 题组共享图）', async ({ page, goto }) => {
+    await goto(url('/'), { waitUntil: 'hydration' })
+    await page.getByTestId('filter-year-from').selectOption('2019')
+    await page.getByTestId('filter-year-to').selectOption('2019')
+    // 题组卡片显示共享插图（图挂在组内首个成员上，全组共享）
+    await expect(page.getByTestId('group-figures').first()).toBeVisible()
+    // 单题卡片显示自身插图
+    await expect(page.getByTestId('qc-figures').first()).toBeVisible()
+  })
+
   test('年份筛选命中数随条件变化', async ({ page, goto }) => {
     await goto(url('/'), { waitUntil: 'hydration' })
     await expect(page.getByTestId('search-count')).toContainText('267')
