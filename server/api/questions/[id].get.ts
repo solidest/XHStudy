@@ -1,9 +1,10 @@
-import { eq, sql } from 'drizzle-orm'
+import { eq } from 'drizzle-orm'
 import { getBankDb } from '../../db/client'
-import { questions, questionTags, figures, questionPoints, examPoints, questionGroups, knowledgeNodes, tutorials } from '../../db/schema.bank'
+import { questions, questionTags, questionPoints, examPoints, knowledgeNodes, tutorials } from '../../db/schema.bank'
 import { raiseApiError } from '../../utils/api-error'
 import { allowAnswer } from '../../utils/auth'
 import { difficultyLevelFromSystem } from '../../services/stats'
+import { findQuestionGroup, groupMemberIds, effectiveFigures } from '../../utils/questionContext'
 
 export default defineEventHandler((event) => {
   const id = getRouterParam(event, 'id')
@@ -26,27 +27,19 @@ export default defineEventHandler((event) => {
     : { level: q.difficultyManual, source: 'manual' as const, calcAt: null, system: null }
 
   const tags = db.select().from(questionTags).where(eq(questionTags.questionId, id)).all()
-  const figs = db.select().from(figures).where(eq(figures.questionId, id)).all()
+  // 有效插图：自身 + 所属题组共享插图（图挂在组内首个成员上，其余成员继承）
+  const figs = effectiveFigures(db, id)
   const points = db.select({ pointCode: examPoints.pointCode, name: examPoints.name })
     .from(questionPoints)
     .innerJoin(examPoints, eq(examPoints.pointCode, questionPoints.pointCode))
     .where(eq(questionPoints.questionId, id))
     .all()
 
-  // 题组聚合：精确匹配成员 JSON（转义 _ / % / \，避免 LIKE 通配与前缀碰撞）
-  const escapedId = id.replace(/[\\_%]/g, (c) => `\\${c}`)
-  const group = db
-    .select()
-    .from(questionGroups)
-    .where(sql`${questionGroups.memberIds} LIKE ${`%"${escapedId}"%`} ESCAPE '\\'`)
-    .get()
+  // 题组聚合：共享材料 + 成员
+  const group = findQuestionGroup(db, id)
   let groupInfo = null
   if (group) {
-    let memberIds: string[] = []
-    try {
-      memberIds = JSON.parse(group.memberIds ?? '[]') as string[]
-    } catch { /* ignore */ }
-    groupInfo = { groupId: group.groupId, material: group.material, memberIds }
+    groupInfo = { groupId: group.groupId, material: group.material, memberIds: groupMemberIds(group) }
   }
 
   // 主节点信息 + 教程（侧栏：节点说明 + 教程摘要 + 跳转；无教程标「待补」）

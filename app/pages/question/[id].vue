@@ -136,6 +136,10 @@ const groupMembers = computed(() => data.value?.group?.memberIds ?? [])
             </div>
           </header>
 
+          <div v-if="data.group?.material" data-testid="detail-material" class="rounded bg-secondary/50 p-2 text-sm">
+            <span class="text-muted-foreground">材料：</span>{{ data.group.material }}
+          </div>
+
           <p data-testid="detail-stem" class="font-medium">{{ data.question.stem }}</p>
 
           <ul v-if="options.length" class="space-y-1 pl-4 text-sm">

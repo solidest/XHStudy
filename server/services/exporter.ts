@@ -4,10 +4,11 @@
  */
 import { readFileSync, existsSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { eq, inArray } from 'drizzle-orm'
+import { inArray } from 'drizzle-orm'
 import { Document, Packer, Paragraph, TextRun, HeadingLevel, ImageRun } from 'docx'
 import { getBankDb } from '../db/client'
-import { questions, figures } from '../db/schema.bank'
+import { questions } from '../db/schema.bank'
+import { findQuestionGroup, effectiveFigures } from '../utils/questionContext'
 
 export interface ExportOptions {
   questionIds: string[]
@@ -26,11 +27,16 @@ interface QuestionRow {
   optionsJson: string | null
   answer: string | null
   analysis: string | null
+  /** 题组共享材料（存在时拼接在小题题干前） */
+  material?: string | null
 }
 
 function fetchOrderedQuestions(opts: ExportOptions): QuestionRow[] {
   const db = getBankDb()
   const rows = db.select().from(questions).where(inArray(questions.questionId, opts.questionIds)).all() as QuestionRow[]
+  for (const r of rows) {
+    r.material = findQuestionGroup(db, r.questionId)?.material ?? null
+  }
   const order = new Map(opts.questionIds.map((id, i) => [id, i]))
   rows.sort((a, b) => (order.get(a.questionId) ?? 0) - (order.get(b.questionId) ?? 0))
   return rows
@@ -58,16 +64,17 @@ export async function exportDocx(opts: ExportOptions): Promise<Buffer> {
       options.push(...(JSON.parse(q.optionsJson ?? '[]') as string[]))
     } catch { /* ignore */ }
 
+    const fullStem = q.material ? `${q.material}\n${q.stem}` : q.stem
     children.push(new Paragraph({
-      children: [new TextRun({ text: `${i + 1}．（${q.score} 分）${q.stem}`, bold: true, size: 24 })],
+      children: [new TextRun({ text: `${i + 1}．（${q.score} 分）${fullStem}`, bold: true, size: 24 })],
     }))
     for (const opt of options) {
       children.push(new Paragraph({ children: [new TextRun({ text: opt, size: 22 })], indent: { left: 360 } }))
     }
 
-    // 配图
+    // 配图（含题组共享插图）
     if (opts.withFigures) {
-      const figs = db.select().from(figures).where(eq(figures.questionId, q.questionId)).all()
+      const figs = effectiveFigures(db, q.questionId)
       for (const f of figs) {
         const abs = resolve(process.cwd(), f.path)
         if (!existsSync(abs)) continue
@@ -126,12 +133,13 @@ function buildPaperHtml(rows: QuestionRow[], opts: ExportOptions): string {
       options.push(...(JSON.parse(q.optionsJson ?? '[]') as string[]))
     } catch { /* ignore */ }
     parts.push(`<div style="margin:12px 0;page-break-inside:avoid">`)
-    parts.push(`<p><b>${i + 1}．（${q.score} 分）</b>${escapeHtml(q.stem)}</p>`)
+    const fullStem = q.material ? `${q.material}\n${q.stem}` : q.stem
+    parts.push(`<p><b>${i + 1}．（${q.score} 分）</b>${escapeHtml(fullStem)}</p>`)
     for (const opt of options) parts.push(`<p style="margin-left:24px">${escapeHtml(opt)}</p>`)
 
-    // 配图（base64 内联，Playwright 可直接渲染）
+    // 配图（含题组共享插图，base64 内联）
     if (opts.withFigures) {
-      const figs = db.select().from(figures).where(eq(figures.questionId, q.questionId)).all()
+      const figs = effectiveFigures(db, q.questionId)
       for (const f of figs) {
         const abs = resolve(process.cwd(), f.path)
         if (!existsSync(abs)) continue

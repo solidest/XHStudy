@@ -48,6 +48,14 @@ test.describe('M2 检索与详情', () => {
     await expect(page.getByTestId('detail-primary-tags')).toBeVisible()
   })
 
+  test('题组子题继承共享材料与插图', async ({ page, goto }) => {
+    // 2019_2 是题组 2019_1_2 的成员，共享材料 + 图1（图挂在 2019_1 上）
+    await goto(url('/question/2019_2'), { waitUntil: 'hydration' })
+    await expect(page.getByTestId('detail-id')).toHaveText('2019_2')
+    await expect(page.getByTestId('detail-material')).toContainText('点亮中国')
+    await expect(page.getByTestId('detail-figures')).toBeVisible()
+  })
+
   test('题组聚合展示成员（材料不重复）', async ({ page, goto }) => {
     await goto(url('/question/2024_1'), { waitUntil: 'hydration' })
     await expect(page.getByTestId('detail-id')).toHaveText('2024_1')
