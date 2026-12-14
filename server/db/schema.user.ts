@@ -69,10 +69,11 @@ export const mistakes = sqliteTable(
   ],
 )
 
-// ---- 作答记录（难度回填数据源，不进入他人推荐画像）----
+// ---- 作答记录（难度回填数据源，不进入他人推荐画像；多次作答累计为多次记录）----
 export const answers = sqliteTable(
   'answers',
   {
+    id: integer('id').primaryKey({ autoIncrement: true }),
     userId: text('user_id').notNull(),
     questionId: text('question_id').notNull(),
     respondedAnswer: text('responded_answer'),
@@ -80,9 +81,9 @@ export const answers = sqliteTable(
     answeredAt: text('answered_at'),
   },
   (t) => [
-    primaryKey({ columns: [t.userId, t.questionId], name: 'pk_answers' }),
     foreignKey({ columns: [t.userId], foreignColumns: [users.id], name: 'fk_answers_user' }),
     index('idx_answers_question').on(t.questionId),
+    index('idx_answers_user_question').on(t.userId, t.questionId),
   ],
 )
 
@@ -113,3 +114,10 @@ export const auditLog = sqliteTable(
   },
   (t) => [index('idx_audit_actor').on(t.actorId), index('idx_audit_created').on(t.createdAt)],
 )
+
+// ---- 后台设置（键值，游客解析可见开关等，验收 16）----
+export const settings = sqliteTable('settings', {
+  key: text('key').primaryKey(),
+  value: text('value'),
+})
+

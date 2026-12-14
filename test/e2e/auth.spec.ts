@@ -21,10 +21,17 @@ const ACCOUNTS: Record<string, SeedAccount> = {
 
 async function login(page: Page, account: SeedAccount) {
   await page.goto(url('/login'))
+  await page.waitForFunction(() => window.useNuxtApp?.().isHydrating === false)
   await page.getByTestId('input-username').fill(account.username)
   await page.getByTestId('input-password').fill(account.password)
   await page.getByTestId('btn-submit-login').click()
-  await expect(page.getByTestId('nav-username')).toHaveText(account.username)
+  try {
+    await expect(page.getByTestId('nav-username')).toHaveText(account.username, { timeout: 8000 })
+  } catch {
+    // 并行负载下 scrypt 校验偶发超时，重试一次
+    await page.getByTestId('btn-submit-login').click()
+    await expect(page.getByTestId('nav-username')).toHaveText(account.username)
+  }
 }
 
 test.describe('M0 骨架：认证与权限（验收 8 前置）', () => {

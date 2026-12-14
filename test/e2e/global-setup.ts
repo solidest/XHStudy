@@ -19,4 +19,6 @@ export default async function globalSetup() {
 
   execSync('bun run db:migrate', { stdio: 'inherit', env })
   execSync('bun run db:seed', { stdio: 'inherit', env })
+  // 导入真题数据（questions/figures/groups/tags/考点/FTS5）到演练库 bank.db
+  execSync('bun run db:import', { stdio: 'inherit', env })
 }

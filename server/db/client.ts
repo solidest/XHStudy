@@ -22,7 +22,7 @@ function resolveDbPath(envKey: string, fallback: string): string {
   return p
 }
 
-function openSqlite(path: string, name: string): Database.Database {
+function openSqlite(path: string, _name: string): Database.Database {
   const db = new Database(path)
   db.pragma('journal_mode = WAL')
   db.pragma('busy_timeout = 5000')
@@ -31,12 +31,20 @@ function openSqlite(path: string, name: string): Database.Database {
 }
 
 let bankDbInstance: BankDb | undefined
+let bankRawInstance: Database.Database | undefined
 let userDbInstance: UserDb | undefined
+
+/** bank.db 原始 better-sqlite3 连接（供 FTS5 等原生 SQL 使用） */
+export function getBankRaw(): Database.Database {
+  if (!bankRawInstance) {
+    bankRawInstance = openSqlite(resolveDbPath('BANK_DB_PATH', 'data/bank.db'), 'bank')
+  }
+  return bankRawInstance
+}
 
 export function getBankDb(): BankDb {
   if (!bankDbInstance) {
-    const raw = openSqlite(resolveDbPath('BANK_DB_PATH', 'data/bank.db'), 'bank')
-    bankDbInstance = drizzle(raw, { schema: bankSchema })
+    bankDbInstance = drizzle(getBankRaw(), { schema: bankSchema })
   }
   return bankDbInstance
 }

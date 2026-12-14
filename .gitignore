@@ -42,3 +42,6 @@ output/
 *.png
 *.pdf
 *.docx
+
+# 附件图（不入库，本地符号链接指向原始数据；DB 只存相对路径）
+storage/

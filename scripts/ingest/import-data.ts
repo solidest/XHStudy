@@ -6,7 +6,7 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { eq, and, isNull, sql } from 'drizzle-orm'
-import { getBankDb } from '../../server/db/client'
+import { getBankDb, getBankRaw } from '../../server/db/client'
 import {
   questions,
   figures,
@@ -19,6 +19,7 @@ import {
   tutorials,
 } from '../../server/db/schema.bank'
 import { computeFacts, validateYearScoreTotals } from '../../server/services/stats'
+import { buildFtsContent } from '../../server/utils/fts'
 
 const OUT_DIR = resolve(process.cwd(), 'docs/data/out')
 
@@ -216,10 +217,41 @@ function validateBank(): void {
     }
   }
 
+  // 4. module_code 与 node_code 首段一致（冗余字段防漂移）
+  for (const n of db.select().from(knowledgeNodes).all()) {
+    const first = n.nodeCode.split('.')[0]
+    if (n.moduleCode !== first) {
+      problems.push(`节点 ${n.nodeCode} module_code=${n.moduleCode} ≠ 首段 ${first}`)
+    }
+  }
+
   if (problems.length) {
     throw new Error('[validate] 入库校验阻断（不符禁止入库）：\n  - ' + problems.join('\n  - '))
   }
   console.log('[validate] 校验红线通过：无未打标、主次合规、逐年分值合计 == 100')
+}
+
+/** 重建 FTS5 全文索引（中文按字切分） */
+function populateFts(): void {
+  const raw = getBankRaw()
+  raw.exec('CREATE VIRTUAL TABLE IF NOT EXISTS questions_fts USING fts5(question_id UNINDEXED, content)')
+  raw.prepare('DELETE FROM questions_fts').run()
+  const rows = raw.prepare('SELECT question_id, stem, options_json, answer, analysis, pitfall FROM questions').all() as {
+    question_id: string
+    stem: string
+    options_json: string | null
+    answer: string | null
+    analysis: string | null
+    pitfall: string | null
+  }[]
+  const insert = raw.prepare('INSERT INTO questions_fts(question_id, content) VALUES (?, ?)')
+  const populate = raw.transaction((list: typeof rows) => {
+    for (const q of list) {
+      insert.run(q.question_id, buildFtsContent(q))
+    }
+  })
+  populate(rows)
+  console.log(`[fts] FTS5 索引已重建（${rows.length} 题）`)
 }
 
 function main() {
@@ -352,6 +384,9 @@ function main() {
 
   // 入库校验（阻断式）
   validateBank()
+
+  // FTS5 全文索引（中文按字切分）
+  populateFts()
 
   console.log(`[import] 完成：${nTotal} 节点 / ${pTotal} 考点 / ${papers.length} 套卷 / ${qTotal} 题 / ${fTotal} 图 / ${gTotal} 题组 / ${tTotal} 标签 / ${qpTotal} 题考点 → data/bank.db`)
 }

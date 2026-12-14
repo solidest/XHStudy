@@ -56,3 +56,32 @@ describe('stats 校验红线（需求 4.6）', () => {
     expect(unknown).toMatchObject({ ok: false, expectedTotal: null, actualTotal: 50, diff: 50 })
   })
 })
+
+describe('难度回填冷启动口径（验收 13）', () => {
+  it('不足 30 条或不足 10 账号 → 不写入（返回 null）', async () => {
+    const { systemDifficulty } = await import('#server/services/stats')
+    expect(systemDifficulty(Array.from({ length: 29 }, () => 1), 10)).toBeNull()
+    expect(systemDifficulty(Array.from({ length: 30 }, () => 1), 9)).toBeNull()
+  })
+
+  it('达标 → 1 − 平均得分率', async () => {
+    const { systemDifficulty } = await import('#server/services/stats')
+    // 30 条作答、10 账号，平均得分率 0.8 → 难度 0.2
+    const rates = Array.from({ length: 30 }, () => 0.8)
+    expect(systemDifficulty(rates, 10)).toBeCloseTo(0.2, 3)
+    // 平均得分率 0.2 → 难度 0.8
+    expect(systemDifficulty(Array.from({ length: 30 }, () => 0.2), 10)).toBeCloseTo(0.8, 3)
+  })
+})
+
+describe('系统难度分档（验收 13）', () => {
+  it('得分率 ≥0.75 → 易；0.45—0.75 → 中；<0.45 → 难', async () => {
+    const { difficultyLevelFromSystem } = await import('#server/services/stats')
+    // difficulty = 1 − 得分率
+    expect(difficultyLevelFromSystem(0.2)).toBe('易') // 得分率 0.8
+    expect(difficultyLevelFromSystem(0.25)).toBe('易') // 得分率 0.75
+    expect(difficultyLevelFromSystem(0.3)).toBe('中') // 得分率 0.7
+    expect(difficultyLevelFromSystem(0.55)).toBe('中') // 得分率 0.45
+    expect(difficultyLevelFromSystem(0.6)).toBe('难') // 得分率 0.4
+  })
+})
