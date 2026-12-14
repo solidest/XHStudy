@@ -17,6 +17,8 @@ test.describe('M3 分析与网络', () => {
     const body = await resp.json()
     expect(body.hitCount + body.zeroHitCount).toBe(145)
     expect(body.untaggedCount).toBe(0)
+    // 教程覆盖（验收 2）：教程已绑定 + 待补 = 223 非根节点
+    expect(body.tutorialCount + body.tutorialMissingCount).toBe(223)
     // 冷热榜按命中数排序
     expect(body.hot[0].count).toBeGreaterThanOrEqual(body.hot[1].count)
   })
@@ -72,12 +74,25 @@ test.describe('M3 分析与网络', () => {
     }
   })
 
-  test('边列表 CSV 导出', async ({ page }) => {
+  test('边列表 CSV 导出（需 analysis:export 权限）', async ({ page }) => {
+    // researcher 持有 analysis:export；游客无此权限应 403
+    await page.goto(url('/login'))
+    await page.waitForFunction(() => window.useNuxtApp?.().isHydrating === false)
+    await page.getByTestId('input-username').fill('researcher')
+    await page.getByTestId('input-password').fill('researcher123')
+    await page.getByTestId('btn-submit-login').click()
+    await expect(page.getByTestId('nav-username')).toHaveText('researcher', { timeout: 8000 })
+
     const resp = await page.request.get(url('/api/graph/network.csv?level=2&threshold=2'))
     expect(resp.status()).toBe(200)
     const csv = await resp.text()
     expect(csv.startsWith('source,target,count')).toBe(true)
     expect(csv.trim().split('\n').length).toBeGreaterThan(1)
+  })
+
+  test('边列表 CSV 游客越权 403', async ({ page }) => {
+    const resp = await page.request.get(url('/api/graph/network.csv?level=2&threshold=2'))
+    expect(resp.status()).toBe(403)
   })
 
   test('网络节点下钻题目清单 + 教程', async ({ page }) => {

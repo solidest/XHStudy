@@ -32,7 +32,7 @@ function exportHeatmapPng() {
 
 const heatmapCells = ref<HeatmapCell[]>([])
 const matrix = ref<{ nodes: string[]; cells: { source: string; target: string; count: number }[] }>({ nodes: [], cells: [] })
-const coverage = ref<{ hitCount: number; zeroHitCount: number; untaggedCount: number; zeroHit: { nodeCode: string; name: string }[]; untagged: string[]; hot: { code: string; name: string; count: number }[]; cold: { code: string; name: string; count: number }[] }>()
+const coverage = ref<{ hitCount: number; zeroHitCount: number; untaggedCount: number; tutorialCount: number; tutorialMissingCount: number; zeroHit: { nodeCode: string; name: string }[]; untagged: string[]; hot: { code: string; name: string; count: number }[]; cold: { code: string; name: string; count: number }[] }>()
 const trend = ref<{
   moduleRatio: { module: string; year: number; ratio: number }[]
   openQuestions: { year: number; count: number }[]
@@ -255,6 +255,14 @@ async function onHeatmapClick(params: unknown) {
         <div class="rounded-lg border p-3">
           <p class="text-xs text-muted-foreground">未打标题目</p>
           <p class="text-lg font-semibold">{{ coverage?.untaggedCount }}</p>
+        </div>
+        <div class="rounded-lg border p-3">
+          <p class="text-xs text-muted-foreground">教程已绑定</p>
+          <p data-testid="coverage-tutorial-count" class="text-lg font-semibold">{{ coverage?.tutorialCount }}</p>
+        </div>
+        <div class="rounded-lg border p-3">
+          <p class="text-xs text-muted-foreground">教程待补</p>
+          <p data-testid="coverage-tutorial-missing" class="text-lg font-semibold">{{ coverage?.tutorialMissingCount }}</p>
         </div>
       </div>
       <div class="grid grid-cols-1 gap-3 md:grid-cols-2">

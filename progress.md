@@ -243,3 +243,13 @@
 ### 结论
 - M6 的「手机端 chromium + webkit」要求满足；16 条验收留据见 `docs/小黑学地理_验收留据.md`。
 - 全浏览器回归：chromium ✅ / webkit ✅ / firefox ⏸（本地环境，留 CI）。
+
+## 会话 14（2026-12-15）— 验收报告整改（中等/轻微 10 项 + 教程覆盖）
+
+### 已完成
+- 中等 3 项：主次互斥运行时强制（复核确认已修）、analysis:export 接线（network.csv 鉴权 + graph 前端 can 守卫）、heatmap 三类 filters 应用（复核确认已修）。
+- 轻微：考点热力图防一题多计（复核确认已修）、knowledge.ts 清理被删节点 aliases/tutorials + 事务包裹 rebuild、整版替换存活标签 kb_version 更新、difficulty 检索统一口径（复核确认已修）、recommendPaper 空+说明（复核确认已修）、recommend 端点 requirePersonal（复核确认已修）、graph/network 查询参数类型校验（qstr）。
+- 教程覆盖（验收 2）：覆盖度看板新增「教程已绑定/待补」计数 + E2E 断言。
+
+### 验证
+- typecheck ✅；unit 26 ✅；lint 0 error；E2E chromium 57 通过，0 flaky。

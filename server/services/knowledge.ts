@@ -6,9 +6,9 @@
  * 整树重建涉及自引用外键（parent_code→node_code）与 question_tags 外键，
  * 采用「重建期间临时关闭 foreign_keys」的 SQLite 常规做法（管理端低频操作）。
  */
-import { sql } from 'drizzle-orm'
+import { sql, eq } from 'drizzle-orm'
 import { getBankDb, getBankRaw } from '../db/client'
-import { knowledgeNodes, knowledgeSnapshots, questionTags } from '../db/schema.bank'
+import { knowledgeNodes, knowledgeSnapshots, questionTags, nodeAliases, tutorials } from '../db/schema.bank'
 
 export interface KnowledgeNodeRow {
   nodeCode: string
@@ -93,39 +93,48 @@ function loadAllTags(): TagRow[] {
   return getBankDb().select().from(questionTags).all() as unknown as TagRow[]
 }
 
-function insertNode(db: ReturnType<typeof getBankDb>, n: KnowledgeNodeInput): void {
-  db.insert(knowledgeNodes).values({
-    nodeCode: n.nodeCode,
-    name: n.name,
-    level: n.level,
-    parentCode: n.parentCode,
-    moduleCode: n.moduleCode,
-    description: n.description ?? null,
-    sort: n.sort ?? null,
-    isTaggable: n.isTaggable ?? 1,
-  }).run()
+/** 清理被删节点的别名/教程（孤儿外键） */
+function cleanOrphans(deletedCodes: Set<string>): void {
+  const db = getBankDb()
+  for (const code of deletedCodes) {
+    db.delete(nodeAliases).where(eq(nodeAliases.nodeCode, code)).run()
+    db.delete(tutorials).where(eq(tutorials.nodeCode, code)).run()
+  }
 }
 
-/** 整树重建（临时关外键） */
+/** 整树重建（临时关外键 + 事务保证原子性） */
 function rebuild(nodes: KnowledgeNodeInput[], tags: TagRow[]): void {
   const db = getBankDb()
   const raw = getBankRaw()
   raw.pragma('foreign_keys = OFF')
   try {
-    db.delete(questionTags).run()
-    db.delete(knowledgeNodes).run()
-    for (const n of nodes) insertNode(db, n)
-    for (const t of tags) {
-      db.insert(questionTags).values({
-        questionId: t.questionId,
-        nodeCode: t.nodeCode,
-        role: t.role,
-        scope: t.scope,
-        kbVersion: t.kbVersion,
-        taggedBy: t.taggedBy,
-        taggedAt: t.taggedAt,
-      }).run()
-    }
+    db.transaction((tx) => {
+      tx.delete(questionTags).run()
+      tx.delete(knowledgeNodes).run()
+      for (const n of nodes) {
+        tx.insert(knowledgeNodes).values({
+          nodeCode: n.nodeCode,
+          name: n.name,
+          level: n.level,
+          parentCode: n.parentCode,
+          moduleCode: n.moduleCode,
+          description: n.description ?? null,
+          sort: n.sort ?? null,
+          isTaggable: n.isTaggable ?? 1,
+        }).run()
+      }
+      for (const t of tags) {
+        tx.insert(questionTags).values({
+          questionId: t.questionId,
+          nodeCode: t.nodeCode,
+          role: t.role,
+          scope: t.scope,
+          kbVersion: t.kbVersion,
+          taggedBy: t.taggedBy,
+          taggedAt: t.taggedAt,
+        }).run()
+      }
+    })
   } finally {
     raw.pragma('foreign_keys = ON')
   }
@@ -156,9 +165,13 @@ export function replaceKnowledgeTree(newNodes: KnowledgeNodeInput[], apply: bool
     createdAt: new Date().toISOString(),
   }).run()
 
-  // 保留未删节点的打标，删节点的打标清除
+  // 保留未删节点的打标，删节点的打标清除；清理被删节点的别名/教程（孤儿外键）
   const deletedSet = new Set(diff.deleted)
-  const remainingTags = loadAllTags().filter((t) => !deletedSet.has(t.nodeCode))
+  cleanOrphans(deletedSet)
+  // 存活标签随新树版本更新 kb_version（版本一致性）
+  const remainingTags = loadAllTags()
+    .filter((t) => !deletedSet.has(t.nodeCode))
+    .map((t) => ({ ...t, kbVersion }))
   rebuild(newNodes, remainingTags)
   return { diff, applied: true }
 }

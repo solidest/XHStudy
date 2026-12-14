@@ -7,7 +7,7 @@
  */
 import { eq, and, sql, inArray } from 'drizzle-orm'
 import { getBankDb, getUserDb } from '../db/client'
-import { questions, questionTags, questionGroups, knowledgeNodes, examPoints, questionPoints } from '../db/schema.bank'
+import { questions, questionTags, questionGroups, knowledgeNodes, examPoints, questionPoints, tutorials } from '../db/schema.bank'
 import { answers } from '../db/schema.user'
 import type { NodeQuestionYearFact, PaperType, ModuleCode, FigureType } from '#shared/types'
 
@@ -466,10 +466,15 @@ export function coverageBoard() {
     .all()
   const hot = [...hit].sort((a, b) => b.count - a.count).slice(0, 10)
   const cold = [...hit].sort((a, b) => a.count - b.count).slice(0, 10)
+  // 教程覆盖（验收 2）：每节点绑定教程片段或显式标「待补」
+  const tutorialNodes = new Set(db.select({ nodeCode: tutorials.nodeCode }).from(tutorials).all().map((t) => t.nodeCode))
+  const tutorialMissing = nodes.filter((n) => n.level >= 1 && !tutorialNodes.has(n.nodeCode))
   return {
     hitCount: hit.length,
     zeroHitCount: zeroHit.length,
     untaggedCount: untagged.length,
+    tutorialCount: tutorialNodes.size,
+    tutorialMissingCount: tutorialMissing.length,
     zeroHit: zeroHit.map((z) => ({ nodeCode: z.code, name: z.name })),
     untagged: untagged.map((u) => u.questionId),
     hot,

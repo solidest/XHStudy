@@ -15,6 +15,7 @@ interface NetEdge {
 const level = ref(2)
 const threshold = ref(2)
 const moduleFilter = ref('')
+const { can } = useRole()
 
 // 支持从关联矩阵跳转带入筛选条件
 const route = useRoute()
@@ -223,7 +224,7 @@ function exportPng() {
         清除两跳聚焦
       </button>
       <button data-testid="graph-export-png" class="rounded border px-2 py-1 hover:bg-secondary" @click="exportPng">导出 PNG</button>
-      <a data-testid="graph-export-csv" class="rounded border px-2 py-1 hover:bg-secondary" :href="`/api/graph/network.csv?level=${level}&threshold=${threshold}${moduleFilter ? `&module=${moduleFilter}` : ''}`" download>导出边列表 CSV</a>
+      <a v-if="can('analysis:export')" data-testid="graph-export-csv" class="rounded border px-2 py-1 hover:bg-secondary" :href="`/api/graph/network.csv?level=${level}&threshold=${threshold}${moduleFilter ? `&module=${moduleFilter}` : ''}`" download>导出边列表 CSV</a>
     </div>
 
     <div class="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_280px]">
