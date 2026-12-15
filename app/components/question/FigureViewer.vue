@@ -19,7 +19,7 @@ const src = computed(() => `/api/figures/${props.figure.path.replace(/^storage\/
     <img
       :src="src"
       :alt="figure.caption ?? ''"
-      class="max-h-64 max-w-full cursor-zoom-in rounded border"
+      class="max-h-96 max-w-full cursor-zoom-in rounded border"
       loading="lazy"
       @click="zoomed = true"
     >

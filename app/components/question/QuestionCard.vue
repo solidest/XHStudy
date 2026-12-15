@@ -21,8 +21,6 @@ const props = defineProps<{
   highlight?: string
 }>()
 
-const figSrc = (path: string) => `/api/figures/${path.replace(/^storage\/figures\//, '')}`
-
 const showAnswer = ref(false)
 const showAnalysis = ref(false)
 
@@ -83,15 +81,8 @@ function h(text: string): string {
       <li v-for="(opt, i) in options" :key="i" v-html="h(opt)" />
     </ul>
 
-    <div v-if="figures?.length" data-testid="qc-figures" class="flex flex-wrap gap-2">
-      <img
-        v-for="f in figures"
-        :key="f.figureId"
-        :src="figSrc(f.path)"
-        :alt="f.caption ?? ''"
-        loading="lazy"
-        class="max-h-32 max-w-full rounded border"
-      >
+    <div v-if="figures?.length" data-testid="qc-figures" class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+      <FigureViewer v-for="f in figures" :key="f.figureId" :figure="f" />
     </div>
 
     <div v-if="tags?.length" class="flex flex-wrap gap-1">

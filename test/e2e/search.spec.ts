@@ -7,7 +7,7 @@ test.describe('M2 检索与详情', () => {
     await expect(page.getByTestId('search-count')).toContainText('267')
   })
 
-  test('检索结果展示插图（单题 + 题组共享图）', async ({ page, goto }) => {
+  test('检索结果展示插图（单题 + 题组共享图 + 点击放大）', async ({ page, goto }) => {
     await goto(url('/'), { waitUntil: 'hydration' })
     await page.getByTestId('filter-year-from').selectOption('2019')
     await page.getByTestId('filter-year-to').selectOption('2019')
@@ -15,6 +15,11 @@ test.describe('M2 检索与详情', () => {
     await expect(page.getByTestId('group-figures').first()).toBeVisible()
     // 单题卡片显示自身插图
     await expect(page.getByTestId('qc-figures').first()).toBeVisible()
+    // 点击插图放大（figure-zoom 遮罩出现）
+    await page.getByTestId('group-figures').first().locator('img').click()
+    await expect(page.getByTestId('figure-zoom')).toBeVisible()
+    await page.getByTestId('figure-zoom').click()
+    await expect(page.getByTestId('figure-zoom')).toHaveCount(0)
   })
 
   test('年份筛选命中数随条件变化', async ({ page, goto }) => {
